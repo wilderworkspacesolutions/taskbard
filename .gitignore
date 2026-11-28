@@ -1,0 +1,9 @@
+node_modules/
+dist/
+# downloaded Project Gutenberg texts and catalog (re-created by tools/count_texts.py)
+cache/
+# store page drafts and planning notes (not part of the app)
+itch/
+IDEA.md
+PLAN.md
+*.log

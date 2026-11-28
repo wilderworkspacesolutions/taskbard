@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; media-src file:; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <title>Taskbard</title>
+    <link rel="stylesheet" href="toast.css" />
+  </head>
+  <body>
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <div class="app"><img src="../assets/icon-32.png" alt="" /> Taskbard</div>
+      <div class="main">
+        <img class="logo" src="../assets/icon-256.png" alt="" />
+        <div class="text">
+          <strong id="t-title"></strong>
+          <p id="t-line1"></p>
+          <p id="t-line2"></p>
+          <p class="foot" id="t-foot"></p>
+        </div>
+      </div>
+    </div>
+    <script src="toast.js"></script>
+  </body>
+</html>

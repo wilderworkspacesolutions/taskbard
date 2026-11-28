@@ -1,0 +1,1598 @@
+[
+ {
+  "shelf": "Epics and Myth",
+  "title": "The Iliad",
+  "author": "Homer (Samuel Butler translation)",
+  "year": 1898,
+  "pg": 2199,
+  "pg_title": "The Iliad",
+  "pg_authors": "Homer, 751? BCE-651? BCE; Butler, Samuel, 1835-1902 [Translator]",
+  "candidates": 8
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "The Odyssey",
+  "author": "Homer (Samuel Butler translation)",
+  "year": 1900,
+  "pg": 1727,
+  "pg_title": "The Odyssey\r Rendered into English prose for the use of those who cannot read the original",
+  "pg_authors": "Homer, 751? BCE-651? BCE; Butler, Samuel, 1835-1902 [Translator]",
+  "candidates": 7
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "The Aeneid",
+  "author": "Virgil (John Dryden translation)",
+  "year": 1697,
+  "pg": 228,
+  "pg_title": "The Aeneid",
+  "pg_authors": "Virgil, 71 BCE-20 BCE; Dryden, John, 1631-1700 [Translator]",
+  "candidates": 4
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "Beowulf",
+  "author": "Anonymous (Francis Gummere translation)",
+  "year": 1910,
+  "pg": 981,
+  "pg_title": "Beowulf",
+  "pg_authors": "Gummere, Francis Barton, 1855-1919 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "The Divine Comedy",
+  "author": "Dante (Henry Wadsworth Longfellow translation)",
+  "year": 1867,
+  "pg": 1004,
+  "pg_title": "Divine Comedy, Longfellow's Translation, Complete",
+  "pg_authors": "Dante Alighieri, 1265-1321; Longfellow, Henry Wadsworth, 1807-1882 [Translator]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "Paradise Lost",
+  "author": "John Milton",
+  "year": 1667,
+  "pg": 20,
+  "pg_title": "Paradise Lost",
+  "pg_authors": "Milton, John, 1608-1674",
+  "candidates": 2
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "Metamorphoses",
+  "author": "Ovid (Henry Riley translation)",
+  "year": 1851,
+  "pg": [
+   21765,
+   26073
+  ],
+  "pg_title": "The Metamorphoses of Ovid, Books I-VII + The Metamorphoses of Ovid, Books VIII-XV",
+  "pg_authors": "Ovid, 44 BCE-18?; Riley, Henry T. (Henry Thomas), 1816-1878 [Translator]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "The Kalevala",
+  "author": "Elias Lonnrot (John Martin Crawford translation)",
+  "year": 1888,
+  "pg": 5186,
+  "pg_title": "Kalevala : the Epic Poem of Finland — Complete",
+  "pg_authors": "Lönnrot, Elias, 1802-1884 [Compiler]; Crawford, John Martin, 1845-1916 [Translator]",
+  "candidates": 5
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "The Song of Roland",
+  "author": "Anonymous (C. K. Scott Moncrieff translation)",
+  "year": 1919,
+  "pg": 391,
+  "pg_title": "The Song of Roland",
+  "pg_authors": "Scott-Moncrieff, C. K. (Charles Kenneth), 1889-1930 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "The Nibelungenlied",
+  "author": "Anonymous (George Henry Needler translation)",
+  "year": 1904,
+  "pg": 7321,
+  "pg_title": "The Nibelungenlied Translated into Rhymed English Verse in the Metre of the Original",
+  "pg_authors": "Needler, G. H. (George Henry), 1866-1962 [Translator]",
+  "candidates": 3
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "Le Morte d'Arthur, Volume 1",
+  "author": "Thomas Malory",
+  "year": 1485,
+  "pg": 1251,
+  "pg_title": "Le Morte d'Arthur: Volume 1",
+  "pg_authors": "Malory, Thomas, Sir, -1471",
+  "candidates": 1
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "The Faerie Queene",
+  "author": "Edmund Spenser (J. C. Smith edition)",
+  "year": 1909,
+  "pg": [
+   70717,
+   72698
+  ],
+  "pg_title": "Spenser's Faerie Queene, Vol. 1 (of 2) + Spenser's Faerie Queene, Vol. 2 (of 2)",
+  "pg_authors": "Spenser, Edmund, 1552?-1599; Smith, J. C. (James Cruickshanks), 1867-1946 [Editor]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "The Argonautica",
+  "author": "Apollonius of Rhodes (R. C. Seaton translation)",
+  "year": 1912,
+  "pg": 830,
+  "pg_title": "The Argonautica",
+  "pg_authors": "Apollonius, Rhodius; Seaton, R. C. (Robert Cooper), 1853-1915 [Translator]",
+  "candidates": 2
+ },
+ {
+  "shelf": "Epics and Myth",
+  "title": "The Age of Fable",
+  "author": "Thomas Bulfinch",
+  "year": 1855,
+  "pg": 4925,
+  "pg_title": "The Age of Fable",
+  "pg_authors": "Bulfinch, Thomas, 1796-1867",
+  "candidates": 4
+ },
+ {
+  "shelf": "Plays",
+  "title": "Hamlet",
+  "author": "William Shakespeare",
+  "year": 1603,
+  "pg": 1122,
+  "pg_title": "Hamlet",
+  "pg_authors": "Shakespeare, William, 1564-1616",
+  "candidates": 7
+ },
+ {
+  "shelf": "Plays",
+  "title": "Macbeth",
+  "author": "William Shakespeare",
+  "year": 1623,
+  "pg": 1533,
+  "pg_title": "Macbeth",
+  "pg_authors": "Shakespeare, William, 1564-1616",
+  "candidates": 4
+ },
+ {
+  "shelf": "Plays",
+  "title": "Romeo and Juliet",
+  "author": "William Shakespeare",
+  "year": 1597,
+  "pg": 1112,
+  "pg_title": "Romeo and Juliet",
+  "pg_authors": "Shakespeare, William, 1564-1616",
+  "candidates": 5
+ },
+ {
+  "shelf": "Plays",
+  "title": "King Lear",
+  "author": "William Shakespeare",
+  "year": 1608,
+  "pg": 1128,
+  "pg_title": "King Lear",
+  "pg_authors": "Shakespeare, William, 1564-1616",
+  "candidates": 4
+ },
+ {
+  "shelf": "Plays",
+  "title": "Othello",
+  "author": "William Shakespeare",
+  "year": 1622,
+  "pg": 1127,
+  "pg_title": "Othello",
+  "pg_authors": "Shakespeare, William, 1564-1616",
+  "candidates": 4
+ },
+ {
+  "shelf": "Plays",
+  "title": "A Midsummer Night's Dream",
+  "author": "William Shakespeare",
+  "year": 1600,
+  "pg": 1113,
+  "pg_title": "A Midsummer Night's Dream",
+  "pg_authors": "Shakespeare, William, 1564-1616",
+  "candidates": 4
+ },
+ {
+  "shelf": "Plays",
+  "title": "The Tempest",
+  "author": "William Shakespeare",
+  "year": 1623,
+  "pg": 1135,
+  "pg_title": "The Tempest",
+  "pg_authors": "Shakespeare, William, 1564-1616",
+  "candidates": 6
+ },
+ {
+  "shelf": "Plays",
+  "title": "The Theban Plays",
+  "author": "Sophocles (F. Storr translation)",
+  "year": 1912,
+  "pg": 31,
+  "pg_title": "Plays of Sophocles: Oedipus the King; Oedipus at Colonus; Antigone",
+  "pg_authors": "Sophocles, 496? BCE-407 BCE; Storr, Francis, 1839-1919 [Translator]",
+  "candidates": 2
+ },
+ {
+  "shelf": "Plays",
+  "title": "The Oresteia (The House of Atreus)",
+  "author": "Aeschylus (E. D. A. Morshead translation)",
+  "year": 1881,
+  "pg": 8604,
+  "pg_title": "The House of Atreus; Being the Agamemnon, the Libation bearers, and the Furies",
+  "pg_authors": "Aeschylus, 526 BCE-457 BCE; Morshead, E. D. A. (Edmund Doidge Anderson), 1849-1912 [Translator]",
+  "candidates": 2
+ },
+ {
+  "shelf": "Plays",
+  "title": "Lysistrata",
+  "author": "Aristophanes (Jack Lindsay translation)",
+  "year": 1925,
+  "pg": 7700,
+  "pg_title": "Lysistrata",
+  "pg_authors": "Aristophanes, 447? BCE-386? BCE; Lindsay, Norman, 1879-1969 [Illustrator]; Lindsay, Jack, 1900-1990 [Translator]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Plays",
+  "title": "Doctor Faustus",
+  "author": "Christopher Marlowe",
+  "year": 1604,
+  "pg": 779,
+  "pg_title": "The Tragical History of Doctor Faustus\r From the Quarto of 1604",
+  "pg_authors": "Marlowe, Christopher, 1564-1593; Dyce, Alexander, 1798-1869 [Editor]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Plays",
+  "title": "Faust, Part 1",
+  "author": "Johann Wolfgang von Goethe (Bayard Taylor translation)",
+  "year": 1870,
+  "pg": 14591,
+  "pg_title": "Faust [part 1]. Translated Into English in the Original Metres",
+  "pg_authors": "Goethe, Johann Wolfgang von, 1749-1832; Clarke, Harry, 1889-1931 [Illustrator]; Taylor, Bayard, 1825-1878 [Translator]",
+  "candidates": 5
+ },
+ {
+  "shelf": "Plays",
+  "title": "Tartuffe",
+  "author": "Moliere (Curtis Hidden Page translation)",
+  "year": 1908,
+  "pg": 2027,
+  "pg_title": "Tartuffe; Or, The Hypocrite",
+  "pg_authors": "Molière, 1622-1673; Page, Curtis Hidden, 1870-1946 [Translator]",
+  "candidates": 2
+ },
+ {
+  "shelf": "Plays",
+  "title": "A Doll's House",
+  "author": "Henrik Ibsen (R. Farquharson Sharp translation)",
+  "year": 1910,
+  "pg": 2542,
+  "pg_title": "A Doll's House : a play",
+  "pg_authors": "Ibsen, Henrik, 1828-1906; Sharp, R. Farquharson (Robert Farquharson), 1864-1945 [Translator]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Plays",
+  "title": "The Importance of Being Earnest",
+  "author": "Oscar Wilde",
+  "year": 1895,
+  "pg": 844,
+  "pg_title": "The Importance of Being Earnest: A Trivial Comedy for Serious People",
+  "pg_authors": "Wilde, Oscar, 1854-1900",
+  "candidates": 1
+ },
+ {
+  "shelf": "Plays",
+  "title": "Cyrano de Bergerac",
+  "author": "Edmond Rostand (Gladys Thomas and Mary Guillemard translation)",
+  "year": 1898,
+  "pg": 1254,
+  "pg_title": "Cyrano de Bergerac",
+  "pg_authors": "Rostand, Edmond, 1868-1918; Guillemard, Mary F. [Translator]; Thomas, Gladys [Translator]",
+  "candidates": 2
+ },
+ {
+  "shelf": "Plays",
+  "title": "Pygmalion",
+  "author": "George Bernard Shaw",
+  "year": 1913,
+  "pg": 3825,
+  "pg_title": "Pygmalion",
+  "pg_authors": "Shaw, Bernard, 1856-1950",
+  "candidates": 1
+ },
+ {
+  "shelf": "Plays",
+  "title": "Plays by Anton Chekhov, Second Series (with The Cherry Orchard)",
+  "author": "Anton Chekhov (Julius West translation)",
+  "year": 1916,
+  "pg": 7986,
+  "pg_title": "Plays by Anton Chekhov, Second Series",
+  "pg_authors": "Chekhov, Anton Pavlovich, 1860-1904; West, Julius, 1891-1918 [Translator]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Plays",
+  "title": "R.U.R.",
+  "author": "Karel Capek (Paul Selver translation)",
+  "year": 1923,
+  "pg": 59112,
+  "pg_title": "R.U.R. (Rossum's Universal Robots) A Fantastic Melodrama in Three Acts and an Epilogue",
+  "pg_authors": "Čapek, Karel, 1890-1938; Playfair, Nigel, 1874-1934 [Translator]; Selver, Paul, 1888-1970 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Pride and Prejudice",
+  "author": "Jane Austen",
+  "year": 1813,
+  "pg": 1342,
+  "pg_title": "Pride and Prejudice",
+  "pg_authors": "Austen, Jane, 1775-1817",
+  "candidates": 3
+ },
+ {
+  "shelf": "Novels",
+  "title": "Sense and Sensibility",
+  "author": "Jane Austen",
+  "year": 1811,
+  "pg": 161,
+  "pg_title": "Sense and Sensibility",
+  "pg_authors": "Austen, Jane, 1775-1817",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "Emma",
+  "author": "Jane Austen",
+  "year": 1815,
+  "pg": 158,
+  "pg_title": "Emma",
+  "pg_authors": "Austen, Jane, 1775-1817",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Persuasion",
+  "author": "Jane Austen",
+  "year": 1817,
+  "pg": 105,
+  "pg_title": "Persuasion",
+  "pg_authors": "Austen, Jane, 1775-1817",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Northanger Abbey",
+  "author": "Jane Austen",
+  "year": 1817,
+  "pg": 121,
+  "pg_title": "Northanger Abbey",
+  "pg_authors": "Austen, Jane, 1775-1817",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Mansfield Park",
+  "author": "Jane Austen",
+  "year": 1814,
+  "pg": 141,
+  "pg_title": "Mansfield Park",
+  "pg_authors": "Austen, Jane, 1775-1817",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "A Christmas Carol",
+  "author": "Charles Dickens",
+  "year": 1843,
+  "pg": 46,
+  "pg_title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+  "pg_authors": "Dickens, Charles, 1812-1870; Leech, John, 1817-1864 [Illustrator]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Novels",
+  "title": "Oliver Twist",
+  "author": "Charles Dickens",
+  "year": 1838,
+  "pg": 730,
+  "pg_title": "Oliver Twist",
+  "pg_authors": "Dickens, Charles, 1812-1870",
+  "candidates": 5
+ },
+ {
+  "shelf": "Novels",
+  "title": "A Tale of Two Cities",
+  "author": "Charles Dickens",
+  "year": 1859,
+  "pg": 98,
+  "pg_title": "A Tale of Two Cities",
+  "pg_authors": "Dickens, Charles, 1812-1870",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Great Expectations",
+  "author": "Charles Dickens",
+  "year": 1861,
+  "pg": 1400,
+  "pg_title": "Great Expectations",
+  "pg_authors": "Dickens, Charles, 1812-1870",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "David Copperfield",
+  "author": "Charles Dickens",
+  "year": 1850,
+  "pg": 766,
+  "pg_title": "David Copperfield",
+  "pg_authors": "Dickens, Charles, 1812-1870",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "Bleak House",
+  "author": "Charles Dickens",
+  "year": 1853,
+  "pg": 1023,
+  "pg_title": "Bleak House",
+  "pg_authors": "Dickens, Charles, 1812-1870",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Hard Times",
+  "author": "Charles Dickens",
+  "year": 1854,
+  "pg": 786,
+  "pg_title": "Hard Times",
+  "pg_authors": "Dickens, Charles, 1812-1870",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Pickwick Papers",
+  "author": "Charles Dickens",
+  "year": 1837,
+  "pg": 580,
+  "pg_title": "The Pickwick Papers",
+  "pg_authors": "Dickens, Charles, 1812-1870",
+  "candidates": 5
+ },
+ {
+  "shelf": "Novels",
+  "title": "Moby Dick",
+  "author": "Herman Melville",
+  "year": 1851,
+  "pg": 2489,
+  "pg_title": "Moby Dick; Or, The Whale",
+  "pg_authors": "Melville, Herman, 1819-1891",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "Frankenstein",
+  "author": "Mary Shelley",
+  "year": 1818,
+  "pg": 84,
+  "pg_title": "Frankenstein; or, The modern Prometheus",
+  "pg_authors": "Shelley, Mary Wollstonecraft, 1797-1851",
+  "candidates": 3
+ },
+ {
+  "shelf": "Novels",
+  "title": "Dracula",
+  "author": "Bram Stoker",
+  "year": 1897,
+  "pg": 345,
+  "pg_title": "Dracula",
+  "pg_authors": "Stoker, Bram, 1847-1912",
+  "candidates": 3
+ },
+ {
+  "shelf": "Novels",
+  "title": "Jane Eyre",
+  "author": "Charlotte Bronte",
+  "year": 1847,
+  "pg": 1260,
+  "pg_title": "Jane Eyre: An Autobiography",
+  "pg_authors": "Brontë, Charlotte, 1816-1855; Townsend, F. H. (Frederick Henry), 1868-1920 [Illustrator]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Novels",
+  "title": "Wuthering Heights",
+  "author": "Emily Bronte",
+  "year": 1847,
+  "pg": 768,
+  "pg_title": "Wuthering Heights",
+  "pg_authors": "Brontë, Emily, 1818-1848",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Middlemarch",
+  "author": "George Eliot",
+  "year": 1872,
+  "pg": 145,
+  "pg_title": "Middlemarch",
+  "pg_authors": "Eliot, George, 1819-1880",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Vanity Fair",
+  "author": "William Makepeace Thackeray",
+  "year": 1848,
+  "pg": 599,
+  "pg_title": "Vanity Fair",
+  "pg_authors": "Thackeray, William Makepeace, 1811-1863",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Tess of the d'Urbervilles",
+  "author": "Thomas Hardy",
+  "year": 1891,
+  "pg": 110,
+  "pg_title": "Tess of the d'Urbervilles: A Pure Woman",
+  "pg_authors": "Hardy, Thomas, 1840-1928",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Picture of Dorian Gray",
+  "author": "Oscar Wilde",
+  "year": 1890,
+  "pg": 174,
+  "pg_title": "The Picture of Dorian Gray",
+  "pg_authors": "Wilde, Oscar, 1854-1900",
+  "candidates": 3
+ },
+ {
+  "shelf": "Novels",
+  "title": "Strange Case of Dr Jekyll and Mr Hyde",
+  "author": "Robert Louis Stevenson",
+  "year": 1886,
+  "pg": 42,
+  "pg_title": "The strange case of Dr. Jekyll and Mr. Hyde",
+  "pg_authors": "Stevenson, Robert Louis, 1850-1894",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "Treasure Island",
+  "author": "Robert Louis Stevenson",
+  "year": 1883,
+  "pg": 120,
+  "pg_title": "Treasure Island",
+  "pg_authors": "Stevenson, Robert Louis, 1850-1894; Rhead, Louis, 1857-1926 [Illustrator]",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "Alice's Adventures in Wonderland",
+  "author": "Lewis Carroll",
+  "year": 1865,
+  "pg": 11,
+  "pg_title": "Alice's Adventures in Wonderland",
+  "pg_authors": "Carroll, Lewis, 1832-1898",
+  "candidates": 6
+ },
+ {
+  "shelf": "Novels",
+  "title": "Gulliver's Travels",
+  "author": "Jonathan Swift",
+  "year": 1726,
+  "pg": 829,
+  "pg_title": "Gulliver's Travels into Several Remote Nations of the World",
+  "pg_authors": "Swift, Jonathan, 1667-1745",
+  "candidates": 0
+ },
+ {
+  "shelf": "Novels",
+  "title": "Robinson Crusoe",
+  "author": "Daniel Defoe",
+  "year": 1719,
+  "pg": 521,
+  "pg_title": "The Life and Adventures of Robinson Crusoe",
+  "pg_authors": "Defoe, Daniel, 1661?-1731",
+  "candidates": 0
+ },
+ {
+  "shelf": "Novels",
+  "title": "Heart of Darkness",
+  "author": "Joseph Conrad",
+  "year": 1899,
+  "pg": 219,
+  "pg_title": "Heart of Darkness",
+  "pg_authors": "Conrad, Joseph, 1857-1924",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Time Machine",
+  "author": "H. G. Wells",
+  "year": 1895,
+  "pg": 35,
+  "pg_title": "The Time Machine",
+  "pg_authors": "Wells, H. G. (Herbert George), 1866-1946",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "The War of the Worlds",
+  "author": "H. G. Wells",
+  "year": 1898,
+  "pg": 36,
+  "pg_title": "The war of the worlds",
+  "pg_authors": "Wells, H. G. (Herbert George), 1866-1946",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Adventures of Sherlock Holmes",
+  "author": "Arthur Conan Doyle",
+  "year": 1892,
+  "pg": 1661,
+  "pg_title": "The Adventures of Sherlock Holmes",
+  "pg_authors": "Doyle, Arthur Conan, 1859-1930",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Hound of the Baskervilles",
+  "author": "Arthur Conan Doyle",
+  "year": 1902,
+  "pg": 2852,
+  "pg_title": "The Hound of the Baskervilles",
+  "pg_authors": "Doyle, Arthur Conan, 1859-1930",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Adventures of Tom Sawyer",
+  "author": "Mark Twain",
+  "year": 1876,
+  "pg": 74,
+  "pg_title": "The Adventures of Tom Sawyer, Complete",
+  "pg_authors": "Twain, Mark, 1835-1910",
+  "candidates": 0
+ },
+ {
+  "shelf": "Novels",
+  "title": "Adventures of Huckleberry Finn",
+  "author": "Mark Twain",
+  "year": 1884,
+  "pg": 76,
+  "pg_title": "Adventures of Huckleberry Finn",
+  "pg_authors": "Twain, Mark, 1835-1910; Kemble, E. W. (Edward Windsor), 1861-1933 [Illustrator]",
+  "candidates": 10
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Scarlet Letter",
+  "author": "Nathaniel Hawthorne",
+  "year": 1850,
+  "pg": 33,
+  "pg_title": "The Scarlet Letter",
+  "pg_authors": "Hawthorne, Nathaniel, 1804-1864",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "Little Women",
+  "author": "Louisa May Alcott",
+  "year": 1868,
+  "pg": 514,
+  "pg_title": "Little Women",
+  "pg_authors": "Alcott, Louisa May, 1832-1888",
+  "candidates": 3
+ },
+ {
+  "shelf": "Novels",
+  "title": "Uncle Tom's Cabin",
+  "author": "Harriet Beecher Stowe",
+  "year": 1852,
+  "pg": 203,
+  "pg_title": "Uncle Tom's Cabin",
+  "pg_authors": "Stowe, Harriet Beecher, 1811-1896",
+  "candidates": 4
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Call of the Wild",
+  "author": "Jack London",
+  "year": 1903,
+  "pg": 215,
+  "pg_title": "The call of the wild",
+  "pg_authors": "London, Jack, 1876-1916",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Wonderful Wizard of Oz",
+  "author": "L. Frank Baum",
+  "year": 1900,
+  "pg": 55,
+  "pg_title": "The Wonderful Wizard of Oz",
+  "pg_authors": "Baum, L. Frank (Lyman Frank), 1856-1919",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "Anne of Green Gables",
+  "author": "L. M. Montgomery",
+  "year": 1908,
+  "pg": 45,
+  "pg_title": "Anne of Green Gables",
+  "pg_authors": "Montgomery, L. M. (Lucy Maud), 1874-1942",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Secret Garden",
+  "author": "Frances Hodgson Burnett",
+  "year": 1911,
+  "pg": 113,
+  "pg_title": "The Secret Garden",
+  "pg_authors": "Burnett, Frances Hodgson, 1849-1924",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "Peter Pan",
+  "author": "J. M. Barrie",
+  "year": 1911,
+  "pg": 16,
+  "pg_title": "Peter Pan",
+  "pg_authors": "Barrie, J. M. (James Matthew), 1860-1937",
+  "candidates": 6
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Jungle Book",
+  "author": "Rudyard Kipling",
+  "year": 1894,
+  "pg": 236,
+  "pg_title": "The Jungle Book",
+  "pg_authors": "Kipling, Rudyard, 1865-1936",
+  "candidates": 4
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Age of Innocence",
+  "author": "Edith Wharton",
+  "year": 1920,
+  "pg": 541,
+  "pg_title": "The Age of Innocence",
+  "pg_authors": "Wharton, Edith, 1862-1937",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Great Gatsby",
+  "author": "F. Scott Fitzgerald",
+  "year": 1925,
+  "pg": 64317,
+  "pg_title": "The Great Gatsby",
+  "pg_authors": "Fitzgerald, F. Scott (Francis Scott), 1896-1940",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Mrs Dalloway",
+  "author": "Virginia Woolf",
+  "year": 1925,
+  "pg": 71865,
+  "pg_title": "Mrs. Dalloway",
+  "pg_authors": "Woolf, Virginia, 1882-1941",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Sun Also Rises",
+  "author": "Ernest Hemingway",
+  "year": 1926,
+  "pg": 67138,
+  "pg_title": "The Sun Also Rises",
+  "pg_authors": "Hemingway, Ernest, 1899-1961",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Ulysses",
+  "author": "James Joyce",
+  "year": 1922,
+  "pg": 4300,
+  "pg_title": "Ulysses",
+  "pg_authors": "Joyce, James, 1882-1941",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Dubliners",
+  "author": "James Joyce",
+  "year": 1914,
+  "pg": 2814,
+  "pg_title": "Dubliners",
+  "pg_authors": "Joyce, James, 1882-1941",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "A Portrait of the Artist as a Young Man",
+  "author": "James Joyce",
+  "year": 1916,
+  "pg": 4217,
+  "pg_title": "A Portrait of the Artist as a Young Man",
+  "pg_authors": "Joyce, James, 1882-1941",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Crime and Punishment",
+  "author": "Fyodor Dostoevsky (Constance Garnett translation)",
+  "year": 1914,
+  "pg": 2554,
+  "pg_title": "Crime and Punishment",
+  "pg_authors": "Dostoyevsky, Fyodor, 1821-1881; Garnett, Constance, 1861-1946 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Brothers Karamazov",
+  "author": "Fyodor Dostoevsky (Constance Garnett translation)",
+  "year": 1912,
+  "pg": 28054,
+  "pg_title": "The Brothers Karamazov",
+  "pg_authors": "Dostoyevsky, Fyodor, 1821-1881; Garnett, Constance, 1861-1946 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Idiot",
+  "author": "Fyodor Dostoevsky (Eva Martin translation)",
+  "year": 1915,
+  "pg": 2638,
+  "pg_title": "The Idiot",
+  "pg_authors": "Dostoyevsky, Fyodor, 1821-1881; Martin, Eva (Translator) [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Notes from the Underground",
+  "author": "Fyodor Dostoevsky",
+  "year": 1918,
+  "pg": 600,
+  "pg_title": "Notes from the Underground",
+  "pg_authors": "Dostoyevsky, Fyodor, 1821-1881; Garnett, Constance, 1861-1946 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "War and Peace",
+  "author": "Leo Tolstoy (Louise and Aylmer Maude translation)",
+  "year": 1922,
+  "pg": 2600,
+  "pg_title": "War and Peace",
+  "pg_authors": "Tolstoy, Leo, graf, 1828-1910; Maude, Aylmer, 1858-1938 [Translator]; Maude, Louise, 1855-1939 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Anna Karenina",
+  "author": "Leo Tolstoy (Constance Garnett translation)",
+  "year": 1901,
+  "pg": 1399,
+  "pg_title": "Anna Karenina",
+  "pg_authors": "Tolstoy, Leo, graf, 1828-1910; Garnett, Constance, 1861-1946 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Les Miserables",
+  "author": "Victor Hugo (Isabel Hapgood translation)",
+  "year": 1887,
+  "pg": 135,
+  "pg_title": "Les Misérables",
+  "pg_authors": "Hugo, Victor, 1802-1885; Hapgood, Isabel Florence, 1850-1928 [Translator]",
+  "candidates": 6
+ },
+ {
+  "shelf": "Novels",
+  "title": "Notre-Dame de Paris (The Hunchback)",
+  "author": "Victor Hugo (Isabel Hapgood translation)",
+  "year": 1888,
+  "pg": 2610,
+  "pg_title": "Notre-Dame de Paris",
+  "pg_authors": "Hugo, Victor, 1802-1885; Hapgood, Isabel Florence, 1850-1928 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Count of Monte Cristo",
+  "author": "Alexandre Dumas",
+  "year": 1846,
+  "pg": 1184,
+  "pg_title": "The Count of Monte Cristo",
+  "pg_authors": "Dumas, Alexandre, 1802-1870; Maquet, Auguste, 1813-1888",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Three Musketeers",
+  "author": "Alexandre Dumas",
+  "year": 1846,
+  "pg": 1257,
+  "pg_title": "The three musketeers",
+  "pg_authors": "Dumas, Alexandre, 1802-1870; Maquet, Auguste, 1813-1888",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "Twenty Thousand Leagues Under the Sea",
+  "author": "Jules Verne",
+  "year": 1873,
+  "pg": 164,
+  "pg_title": "Twenty Thousand Leagues under the Sea",
+  "pg_authors": "Verne, Jules, 1828-1905",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "Around the World in Eighty Days",
+  "author": "Jules Verne",
+  "year": 1873,
+  "pg": 103,
+  "pg_title": "Around the World in Eighty Days",
+  "pg_authors": "Verne, Jules, 1828-1905; Towle, George M. (George Makepeace), 1841-1893 [Translator]",
+  "candidates": 2
+ },
+ {
+  "shelf": "Novels",
+  "title": "Madame Bovary",
+  "author": "Gustave Flaubert (Eleanor Marx-Aveling translation)",
+  "year": 1886,
+  "pg": 2413,
+  "pg_title": "Madame Bovary",
+  "pg_authors": "Flaubert, Gustave, 1821-1880; Aveling, Eleanor Marx, 1855-1898 [Translator]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Novels",
+  "title": "Candide",
+  "author": "Voltaire",
+  "year": 1759,
+  "pg": 19942,
+  "pg_title": "Candide",
+  "pg_authors": "Voltaire, 1694-1778",
+  "candidates": 1
+ },
+ {
+  "shelf": "Novels",
+  "title": "Don Quixote",
+  "author": "Miguel de Cervantes (John Ormsby translation)",
+  "year": 1885,
+  "pg": 996,
+  "pg_title": "Don Quixote",
+  "pg_authors": "Cervantes Saavedra, Miguel de, 1547-1616; Ormsby, John, 1829-1895 [Translator]",
+  "candidates": 50
+ },
+ {
+  "shelf": "Novels",
+  "title": "The Mysterious Affair at Styles",
+  "author": "Agatha Christie",
+  "year": 1920,
+  "pg": 863,
+  "pg_title": "The Mysterious Affair at Styles",
+  "pg_authors": "Christie, Agatha, 1890-1976",
+  "candidates": 0
+ },
+ {
+  "shelf": "Novels",
+  "title": "Of Human Bondage",
+  "author": "W. Somerset Maugham",
+  "year": 1915,
+  "pg": 351,
+  "pg_title": "Of Human Bondage",
+  "pg_authors": "Maugham, W. Somerset (William Somerset), 1874-1965",
+  "candidates": 0
+ },
+ {
+  "shelf": "Novels",
+  "title": "Swann's Way",
+  "author": "Marcel Proust (C. K. Scott Moncrieff translation)",
+  "year": 1922,
+  "pg": 7178,
+  "pg_title": "Swann's Way",
+  "pg_authors": "Proust, Marcel, 1871-1922; Scott-Moncrieff, C. K. (Charles Kenneth), 1889-1930 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Poetry",
+  "title": "The Raven",
+  "author": "Edgar Allan Poe",
+  "year": 1845,
+  "pg": 1065,
+  "pg_title": "The Raven",
+  "pg_authors": "Poe, Edgar Allan, 1809-1849",
+  "candidates": 6
+ },
+ {
+  "shelf": "Poetry",
+  "title": "Shakespeare's Sonnets",
+  "author": "William Shakespeare",
+  "year": 1609,
+  "pg": 1105,
+  "pg_title": "The Sonnets",
+  "pg_authors": "Shakespeare, William, 1564-1616",
+  "candidates": 3
+ },
+ {
+  "shelf": "Poetry",
+  "title": "Leaves of Grass",
+  "author": "Walt Whitman",
+  "year": 1855,
+  "pg": 1322,
+  "pg_title": "Leaves of Grass",
+  "pg_authors": "Whitman, Walt, 1819-1892",
+  "candidates": 1
+ },
+ {
+  "shelf": "Poetry",
+  "title": "The Canterbury Tales and Other Poems",
+  "author": "Geoffrey Chaucer",
+  "year": 1400,
+  "pg": 2383,
+  "pg_title": "The Canterbury Tales, and Other Poems",
+  "pg_authors": "Chaucer, Geoffrey, 1343?-1400; Purves, David Laing, 1838-1873 [Editor]",
+  "candidates": 3
+ },
+ {
+  "shelf": "Poetry",
+  "title": "The Rime of the Ancient Mariner",
+  "author": "Samuel Taylor Coleridge",
+  "year": 1798,
+  "pg": 151,
+  "pg_title": "The Rime of the Ancient Mariner",
+  "pg_authors": "Coleridge, Samuel Taylor, 1772-1834",
+  "candidates": 1
+ },
+ {
+  "shelf": "Poetry",
+  "title": "The Waste Land",
+  "author": "T. S. Eliot",
+  "year": 1922,
+  "pg": 1321,
+  "pg_title": "The Waste Land",
+  "pg_authors": "Eliot, T. S. (Thomas Stearns), 1888-1965",
+  "candidates": 1
+ },
+ {
+  "shelf": "Poetry",
+  "title": "The Rubaiyat of Omar Khayyam",
+  "author": "Omar Khayyam (Edward FitzGerald translation)",
+  "year": 1859,
+  "pg": 246,
+  "pg_title": "The Rubaiyat of Omar Khayyam",
+  "pg_authors": "Omar Khayyam, 1048-1122; FitzGerald, Edward, 1809-1883 [Translator]",
+  "candidates": 4
+ },
+ {
+  "shelf": "Poetry",
+  "title": "Idylls of the King",
+  "author": "Alfred, Lord Tennyson",
+  "year": 1885,
+  "pg": 610,
+  "pg_title": "Idylls of the King",
+  "pg_authors": "Tennyson, Alfred Tennyson, Baron, 1809-1892",
+  "candidates": 1
+ },
+ {
+  "shelf": "Poetry",
+  "title": "Songs of Innocence and of Experience",
+  "author": "William Blake",
+  "year": 1794,
+  "pg": 1934,
+  "pg_title": "Songs of Innocence and of Experience",
+  "pg_authors": "Blake, William, 1757-1827",
+  "candidates": 1
+ },
+ {
+  "shelf": "Poetry",
+  "title": "Poems by Emily Dickinson, Series One",
+  "author": "Emily Dickinson",
+  "year": 1890,
+  "pg": 2678,
+  "pg_title": "Poems by Emily Dickinson, Series One",
+  "pg_authors": "Dickinson, Emily, 1830-1886; Higginson, Thomas Wentworth, 1823-1911 [Editor]; Todd, Mabel Loomis, 1856-1932 [Editor]",
+  "candidates": 4
+ },
+ {
+  "shelf": "Poetry",
+  "title": "The Song of Hiawatha",
+  "author": "Henry Wadsworth Longfellow",
+  "year": 1855,
+  "pg": 19,
+  "pg_title": "The Song of Hiawatha",
+  "pg_authors": "Longfellow, Henry Wadsworth, 1807-1882; Morris, Woodrow W. [Editor]",
+  "candidates": 2
+ },
+ {
+  "shelf": "Poetry",
+  "title": "Goblin Market and Other Poems",
+  "author": "Christina Rossetti",
+  "year": 1862,
+  "pg": 16950,
+  "pg_title": "Goblin Market, The Prince's Progress, and Other Poems",
+  "pg_authors": "Rossetti, Christina Georgina, 1830-1894",
+  "candidates": 1
+ },
+ {
+  "shelf": "Poetry",
+  "title": "Sonnets from the Portuguese",
+  "author": "Elizabeth Barrett Browning",
+  "year": 1850,
+  "pg": 2002,
+  "pg_title": "Sonnets from the Portuguese",
+  "pg_authors": "Browning, Elizabeth Barrett, 1806-1861",
+  "candidates": 1
+ },
+ {
+  "shelf": "Poetry",
+  "title": "Don Juan",
+  "author": "Lord Byron",
+  "year": 1824,
+  "pg": 21700,
+  "pg_title": "Don Juan",
+  "pg_authors": "Byron, George Gordon Byron, Baron, 1788-1824",
+  "candidates": 1
+ },
+ {
+  "shelf": "Poetry",
+  "title": "Gitanjali",
+  "author": "Rabindranath Tagore",
+  "year": 1912,
+  "pg": 7164,
+  "pg_title": "Gitanjali",
+  "pg_authors": "Tagore, Rabindranath, 1861-1941; Yeats, W. B. (William Butler), 1865-1939 [Author of introduction, etc.]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Poetry",
+  "title": "The Prophet",
+  "author": "Kahlil Gibran",
+  "year": 1923,
+  "pg": 58585,
+  "pg_title": "The Prophet",
+  "pg_authors": "Gibran, Kahlil, 1883-1931",
+  "candidates": 1
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "The Republic",
+  "author": "Plato (Benjamin Jowett translation)",
+  "year": 1871,
+  "pg": 150,
+  "pg_title": "The Republic",
+  "pg_authors": "Plato, 428? BCE-348? BCE; Jowett, Benjamin, 1817-1893 [Translator]",
+  "candidates": 3
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "Meditations",
+  "author": "Marcus Aurelius (Meric Casaubon translation)",
+  "year": 1634,
+  "pg": 2680,
+  "pg_title": "Meditations",
+  "pg_authors": "Marcus Aurelius, Emperor of Rome, 121-180",
+  "candidates": 0
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "The Prince",
+  "author": "Niccolo Machiavelli (W. K. Marriott translation)",
+  "year": 1908,
+  "pg": 1232,
+  "pg_title": "The Prince",
+  "pg_authors": "Machiavelli, Niccolò, 1469-1527; Marriott, W. K. (William Kenaz), -1927 [Translator]",
+  "candidates": 2
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "The Art of War",
+  "author": "Sun Tzu (Lionel Giles translation)",
+  "year": 1910,
+  "pg": 132,
+  "pg_title": "The Art of War",
+  "pg_authors": "Sunzi, active 6th century B.C.; Giles, Lionel, 1875-1958 [Translator]",
+  "candidates": 3
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "The Tao Teh King",
+  "author": "Laozi (James Legge translation)",
+  "year": 1891,
+  "pg": 216,
+  "pg_title": "The Tao Teh King, or the Tao and its Characteristics",
+  "pg_authors": "Laozi; Legge, James, 1815-1897 [Translator]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "The Analects",
+  "author": "Confucius (James Legge translation)",
+  "year": 1861,
+  "pg": 3330,
+  "pg_title": "The Analects of Confucius (from the Chinese Classics)",
+  "pg_authors": "Confucius, 552 BCE-480 BCE; Legge, James, 1815-1897 [Translator]",
+  "candidates": 2
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "Walden (with Civil Disobedience)",
+  "author": "Henry David Thoreau",
+  "year": 1854,
+  "pg": 205,
+  "pg_title": "Walden, and On The Duty Of Civil Disobedience",
+  "pg_authors": "Thoreau, Henry David, 1817-1862",
+  "candidates": 1
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "Essays, First Series",
+  "author": "Ralph Waldo Emerson",
+  "year": 1841,
+  "pg": 2944,
+  "pg_title": "Essays — First Series",
+  "pg_authors": "Emerson, Ralph Waldo, 1803-1882",
+  "candidates": 5
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "Thus Spake Zarathustra",
+  "author": "Friedrich Nietzsche (Thomas Common translation)",
+  "year": 1909,
+  "pg": 1998,
+  "pg_title": "Thus Spake Zarathustra: A Book for All and None",
+  "pg_authors": "Nietzsche, Friedrich Wilhelm, 1844-1900; Common, Thomas, 1850-1919 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "Beyond Good and Evil",
+  "author": "Friedrich Nietzsche (Helen Zimmern translation)",
+  "year": 1907,
+  "pg": 4363,
+  "pg_title": "Beyond Good and Evil",
+  "pg_authors": "Nietzsche, Friedrich Wilhelm, 1844-1900; Zimmern, Helen, 1846-1934 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "Leviathan",
+  "author": "Thomas Hobbes",
+  "year": 1651,
+  "pg": 3207,
+  "pg_title": "Leviathan",
+  "pg_authors": "Hobbes, Thomas, 1588-1679",
+  "candidates": 1
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "Utopia",
+  "author": "Thomas More",
+  "year": 1516,
+  "pg": 2130,
+  "pg_title": "Utopia",
+  "pg_authors": "More, Thomas, Saint, 1478-1535; Morley, Henry, 1822-1894 [Editor]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "On Liberty",
+  "author": "John Stuart Mill",
+  "year": 1859,
+  "pg": 34901,
+  "pg_title": "On Liberty",
+  "pg_authors": "Mill, John Stuart, 1806-1873",
+  "candidates": 1
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "On the Origin of Species",
+  "author": "Charles Darwin",
+  "year": 1859,
+  "pg": 1228,
+  "pg_title": "On the Origin of Species By Means of Natural Selection\r Or, the Preservation of Favoured Races in the Struggle for Life",
+  "pg_authors": "Darwin, Charles, 1809-1882",
+  "candidates": 2
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "The Wealth of Nations",
+  "author": "Adam Smith",
+  "year": 1776,
+  "pg": 3300,
+  "pg_title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+  "pg_authors": "Smith, Adam, 1723-1790",
+  "candidates": 2
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "The Federalist Papers",
+  "author": "Alexander Hamilton, James Madison and John Jay",
+  "year": 1788,
+  "pg": 18,
+  "pg_title": "The Federalist Papers",
+  "pg_authors": "Hamilton, Alexander, 1757-1804; Jay, John, 1745-1829; Madison, James, 1751-1836",
+  "candidates": 2
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "Common Sense",
+  "author": "Thomas Paine",
+  "year": 1776,
+  "pg": 147,
+  "pg_title": "Common Sense",
+  "pg_authors": "Paine, Thomas, 1737-1809",
+  "candidates": 2
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "A Vindication of the Rights of Woman",
+  "author": "Mary Wollstonecraft",
+  "year": 1792,
+  "pg": 3420,
+  "pg_title": "A Vindication of the Rights of Woman\r With Strictures on Political and Moral Subjects",
+  "pg_authors": "Wollstonecraft, Mary, 1759-1797",
+  "candidates": 0
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "Narrative of the Life of Frederick Douglass",
+  "author": "Frederick Douglass",
+  "year": 1845,
+  "pg": 23,
+  "pg_title": "Narrative of the Life of Frederick Douglass, an American Slave",
+  "pg_authors": "Douglass, Frederick, 1818-1895",
+  "candidates": 1
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "The Souls of Black Folk",
+  "author": "W. E. B. Du Bois",
+  "year": 1903,
+  "pg": 408,
+  "pg_title": "The Souls of Black Folk",
+  "pg_authors": "Du Bois, W. E. B. (William Edward Burghardt), 1868-1963",
+  "candidates": 1
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "The Autobiography of Benjamin Franklin",
+  "author": "Benjamin Franklin",
+  "year": 1791,
+  "pg": 20203,
+  "pg_title": "Autobiography of Benjamin Franklin",
+  "pg_authors": "Franklin, Benjamin, 1706-1790; Pine, Frank Woodworth, 1869- [Editor]; Smith, E. Boyd (Elmer Boyd), 1860-1943 [Illustrator]",
+  "candidates": 2
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "The Confessions of Saint Augustine",
+  "author": "Augustine (Edward Pusey translation)",
+  "year": 1838,
+  "pg": 3296,
+  "pg_title": "The Confessions of St. Augustine",
+  "pg_authors": "Augustine, of Hippo, Saint, 354-430; Pusey, E. B. (Edward Bouverie), 1800-1882 [Translator]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Philosophy and Essays",
+  "title": "Democracy in America, Volume 1",
+  "author": "Alexis de Tocqueville (Henry Reeve translation)",
+  "year": 1835,
+  "pg": 815,
+  "pg_title": "Democracy in America — Volume 1",
+  "pg_authors": "Tocqueville, Alexis de, 1805-1859; Reeve, Henry, 1813-1895 [Translator]",
+  "candidates": 2
+ },
+ {
+  "shelf": "Speeches and Short Works",
+  "title": "The Gettysburg Address",
+  "author": "Abraham Lincoln",
+  "year": 1863,
+  "pg": 4,
+  "pg_title": "Lincoln's Gettysburg Address\r Given November 19, 1863 on the battlefield near Gettysburg, Pennsylvania, USA",
+  "pg_authors": "Lincoln, Abraham, 1809-1865",
+  "candidates": 1
+ },
+ {
+  "shelf": "Speeches and Short Works",
+  "title": "The Declaration of Independence",
+  "author": "Thomas Jefferson and the Second Continental Congress",
+  "year": 1776,
+  "pg": 1,
+  "pg_title": "The Declaration of Independence of the United States of America",
+  "pg_authors": "Jefferson, Thomas, 1743-1826",
+  "candidates": 0
+ },
+ {
+  "shelf": "Speeches and Short Works",
+  "title": "The Constitution of the United States",
+  "author": "The Constitutional Convention",
+  "year": 1787,
+  "pg": 5,
+  "pg_title": "The United States Constitution",
+  "pg_authors": "United States",
+  "candidates": 0
+ },
+ {
+  "shelf": "Speeches and Short Works",
+  "title": "The Communist Manifesto",
+  "author": "Karl Marx and Friedrich Engels (Samuel Moore translation)",
+  "year": 1888,
+  "pg": 61,
+  "pg_title": "The Communist Manifesto",
+  "pg_authors": "Marx, Karl, 1818-1883; Engels, Friedrich, 1820-1895",
+  "candidates": 1
+ },
+ {
+  "shelf": "Speeches and Short Works",
+  "title": "A Modest Proposal",
+  "author": "Jonathan Swift",
+  "year": 1729,
+  "pg": 1080,
+  "pg_title": "A Modest Proposal\r For preventing the children of poor people in Ireland, from being a burden on their parents or country, and for making them beneficial to the publick",
+  "pg_authors": "Swift, Jonathan, 1667-1745",
+  "candidates": 1
+ },
+ {
+  "shelf": "Speeches and Short Works",
+  "title": "The Yellow Wallpaper",
+  "author": "Charlotte Perkins Gilman",
+  "year": 1892,
+  "pg": 1952,
+  "pg_title": "The Yellow Wallpaper",
+  "pg_authors": "Gilman, Charlotte Perkins, 1860-1935",
+  "candidates": 1
+ },
+ {
+  "shelf": "Speeches and Short Works",
+  "title": "The Legend of Sleepy Hollow",
+  "author": "Washington Irving",
+  "year": 1820,
+  "pg": 41,
+  "pg_title": "The Legend of Sleepy Hollow",
+  "pg_authors": "Irving, Washington, 1783-1859",
+  "candidates": 1
+ },
+ {
+  "shelf": "Speeches and Short Works",
+  "title": "Rip Van Winkle",
+  "author": "Washington Irving",
+  "year": 1819,
+  "pg": 60976,
+  "pg_title": "Rip Van Winkle",
+  "pg_authors": "Irving, Washington, 1783-1859; Rackham, Arthur, 1867-1939 [Illustrator]",
+  "candidates": 3
+ },
+ {
+  "shelf": "Speeches and Short Works",
+  "title": "The Gift of the Magi",
+  "author": "O. Henry",
+  "year": 1905,
+  "pg": 7256,
+  "pg_title": "The Gift of the Magi",
+  "pg_authors": "Henry, O., 1862-1910",
+  "candidates": 1
+ },
+ {
+  "shelf": "Speeches and Short Works",
+  "title": "The Happy Prince and Other Tales",
+  "author": "Oscar Wilde",
+  "year": 1888,
+  "pg": 902,
+  "pg_title": "The Happy Prince, and Other Tales",
+  "pg_authors": "Wilde, Oscar, 1854-1900",
+  "candidates": 2
+ },
+ {
+  "shelf": "Speeches and Short Works",
+  "title": "Civil Disobedience",
+  "author": "Henry David Thoreau",
+  "year": 1849,
+  "pg": 71,
+  "pg_title": "On the Duty of Civil Disobedience",
+  "pg_authors": "Thoreau, Henry David, 1817-1862",
+  "candidates": 2
+ },
+ {
+  "shelf": "Ancient and Sacred Texts",
+  "title": "The Epic of Gilgamesh (Old Babylonian version)",
+  "author": "Anonymous (Morris Jastrow and Albert Clay translation)",
+  "year": 1920,
+  "pg": 11000,
+  "pg_title": "An Old Babylonian Version of the Gilgamesh Epic",
+  "pg_authors": "Jastrow, Morris, 1861-1921; Clay, Albert Tobias, 1866-1925",
+  "candidates": 1
+ },
+ {
+  "shelf": "Ancient and Sacred Texts",
+  "title": "The Egyptian Book of the Dead",
+  "author": "Anonymous (E. A. Wallis Budge translation)",
+  "year": 1895,
+  "pg": 7145,
+  "pg_title": "The Book of the Dead",
+  "pg_authors": "Budge, E. A. Wallis (Ernest Alfred Wallis), Sir, 1857-1934",
+  "candidates": 1
+ },
+ {
+  "shelf": "Ancient and Sacred Texts",
+  "title": "The Bhagavad Gita (The Song Celestial)",
+  "author": "Anonymous (Edwin Arnold translation)",
+  "year": 1885,
+  "pg": 2388,
+  "pg_title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)\r Being a discourse between Arjuna, Prince of India, and the Supreme Being under the form of Krishna",
+  "pg_authors": "Arnold, Edwin, Sir, 1832-1904 [Translator]",
+  "candidates": 1
+ },
+ {
+  "shelf": "Ancient and Sacred Texts",
+  "title": "The Dhammapada",
+  "author": "Anonymous (F. Max Muller translation)",
+  "year": 1881,
+  "pg": 2017,
+  "pg_title": "Dhammapada, a Collection of Verses; Being One of the Canonical Books of the Buddhists",
+  "pg_authors": "Müller, F. Max (Friedrich Max), 1823-1900 [Translator]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Ancient and Sacred Texts",
+  "title": "The Histories of Herodotus, Volume 1",
+  "author": "Herodotus (G. C. Macaulay translation)",
+  "year": 1890,
+  "pg": 2707,
+  "pg_title": "The History of Herodotus — Volume 1",
+  "pg_authors": "Herodotus, 481? BCE-421? BCE; Macaulay, G. C. (George Campbell), 1852-1915 [Translator]",
+  "candidates": 0
+ },
+ {
+  "shelf": "Ancient and Sacred Texts",
+  "title": "The King James Bible",
+  "author": "Various",
+  "year": 1611,
+  "pg": 10,
+  "pg_title": "The King James Version of the Bible",
+  "pg_authors": "",
+  "candidates": 0
+ },
+ {
+  "shelf": "Collected",
+  "title": "The Complete Works of William Shakespeare",
+  "author": "William Shakespeare",
+  "year": 1623,
+  "pg": 100,
+  "pg_title": "The Complete Works of William Shakespeare",
+  "pg_authors": "Shakespeare, William, 1564-1616",
+  "candidates": 0
+ }
+]

@@ -1,0 +1,1681 @@
+{
+ "source": "Project Gutenberg (www.gutenberg.org), counted by tools/count_texts.py",
+ "rules": "letter = alphabetic character; word = whitespace-separated run containing a letter; PG header, footer and licence removed",
+ "counted": "2026-11-28",
+ "milestones": [
+  {
+   "id": "the-gettysburg-address",
+   "shelf": "Speeches and Short Works",
+   "title": "The Gettysburg Address",
+   "author": "Abraham Lincoln",
+   "year": 1863,
+   "source_pg": 4,
+   "words": 268,
+   "letters": 1152
+  },
+  {
+   "id": "the-raven",
+   "shelf": "Poetry",
+   "title": "The Raven",
+   "author": "Edgar Allan Poe",
+   "year": 1845,
+   "source_pg": 1065,
+   "words": 1075,
+   "letters": 4891
+  },
+  {
+   "id": "the-declaration-of-independence",
+   "shelf": "Speeches and Short Works",
+   "title": "The Declaration of Independence",
+   "author": "Thomas Jefferson and the Second Continental Congress",
+   "year": 1776,
+   "source_pg": 1,
+   "words": 1721,
+   "letters": 8448
+  },
+  {
+   "id": "the-gift-of-the-magi",
+   "shelf": "Speeches and Short Works",
+   "title": "The Gift of the Magi",
+   "author": "O. Henry",
+   "year": 1905,
+   "source_pg": 7256,
+   "words": 2057,
+   "letters": 8678
+  },
+  {
+   "id": "a-modest-proposal",
+   "shelf": "Speeches and Short Works",
+   "title": "A Modest Proposal",
+   "author": "Jonathan Swift",
+   "year": 1729,
+   "source_pg": 1080,
+   "words": 3417,
+   "letters": 15529
+  },
+  {
+   "id": "the-rime-of-the-ancient-mariner",
+   "shelf": "Poetry",
+   "title": "The Rime of the Ancient Mariner",
+   "author": "Samuel Taylor Coleridge",
+   "year": 1798,
+   "source_pg": 151,
+   "words": 3873,
+   "letters": 15503
+  },
+  {
+   "id": "the-waste-land",
+   "shelf": "Poetry",
+   "title": "The Waste Land",
+   "author": "T. S. Eliot",
+   "year": 1922,
+   "source_pg": 1321,
+   "words": 4556,
+   "letters": 19956
+  },
+  {
+   "id": "the-constitution-of-the-united-states",
+   "shelf": "Speeches and Short Works",
+   "title": "The Constitution of the United States",
+   "author": "The Constitutional Convention",
+   "year": 1787,
+   "source_pg": 5,
+   "words": 4692,
+   "letters": 22328
+  },
+  {
+   "id": "sonnets-from-the-portuguese",
+   "shelf": "Poetry",
+   "title": "Sonnets from the Portuguese",
+   "author": "Elizabeth Barrett Browning",
+   "year": 1850,
+   "source_pg": 2002,
+   "words": 5488,
+   "letters": 22625
+  },
+  {
+   "id": "songs-of-innocence-and-of-experience",
+   "shelf": "Poetry",
+   "title": "Songs of Innocence and of Experience",
+   "author": "William Blake",
+   "year": 1794,
+   "source_pg": 1934,
+   "words": 5539,
+   "letters": 22714
+  },
+  {
+   "id": "the-yellow-wallpaper",
+   "shelf": "Speeches and Short Works",
+   "title": "The Yellow Wallpaper",
+   "author": "Charlotte Perkins Gilman",
+   "year": 1892,
+   "source_pg": 1952,
+   "words": 6085,
+   "letters": 24094
+  },
+  {
+   "id": "rip-van-winkle",
+   "shelf": "Speeches and Short Works",
+   "title": "Rip Van Winkle",
+   "author": "Washington Irving",
+   "year": 1819,
+   "source_pg": 60976,
+   "words": 8369,
+   "letters": 37849
+  },
+  {
+   "id": "poems-by-emily-dickinson-series-one",
+   "shelf": "Poetry",
+   "title": "Poems by Emily Dickinson, Series One",
+   "author": "Emily Dickinson",
+   "year": 1890,
+   "source_pg": 2678,
+   "words": 8537,
+   "letters": 36778
+  },
+  {
+   "id": "civil-disobedience",
+   "shelf": "Speeches and Short Works",
+   "title": "Civil Disobedience",
+   "author": "Henry David Thoreau",
+   "year": 1849,
+   "source_pg": 71,
+   "words": 9351,
+   "letters": 40340
+  },
+  {
+   "id": "the-tao-teh-king",
+   "shelf": "Philosophy and Essays",
+   "title": "The Tao Teh King",
+   "author": "Laozi (James Legge translation)",
+   "year": 1891,
+   "source_pg": 216,
+   "words": 10356,
+   "letters": 44491
+  },
+  {
+   "id": "the-communist-manifesto",
+   "shelf": "Speeches and Short Works",
+   "title": "The Communist Manifesto",
+   "author": "Karl Marx and Friedrich Engels (Samuel Moore translation)",
+   "year": 1888,
+   "source_pg": 61,
+   "words": 11447,
+   "letters": 59276
+  },
+  {
+   "id": "the-rubaiyat-of-omar-khayyam",
+   "shelf": "Poetry",
+   "title": "The Rubaiyat of Omar Khayyam",
+   "author": "Omar Khayyam (Edward FitzGerald translation)",
+   "year": 1859,
+   "source_pg": 246,
+   "words": 11677,
+   "letters": 51505
+  },
+  {
+   "id": "the-dhammapada",
+   "shelf": "Ancient and Sacred Texts",
+   "title": "The Dhammapada",
+   "author": "Anonymous (F. Max Muller translation)",
+   "year": 1881,
+   "source_pg": 2017,
+   "words": 11711,
+   "letters": 50095
+  },
+  {
+   "id": "the-legend-of-sleepy-hollow",
+   "shelf": "Speeches and Short Works",
+   "title": "The Legend of Sleepy Hollow",
+   "author": "Washington Irving",
+   "year": 1820,
+   "source_pg": 41,
+   "words": 12214,
+   "letters": 55539
+  },
+  {
+   "id": "the-prophet",
+   "shelf": "Poetry",
+   "title": "The Prophet",
+   "author": "Kahlil Gibran",
+   "year": 1923,
+   "source_pg": 58585,
+   "words": 12468,
+   "letters": 50773
+  },
+  {
+   "id": "the-egyptian-book-of-the-dead",
+   "shelf": "Ancient and Sacred Texts",
+   "title": "The Egyptian Book of the Dead",
+   "author": "Anonymous (E. A. Wallis Budge translation)",
+   "year": 1895,
+   "source_pg": 7145,
+   "words": 12574,
+   "letters": 54478
+  },
+  {
+   "id": "gitanjali",
+   "shelf": "Poetry",
+   "title": "Gitanjali",
+   "author": "Rabindranath Tagore",
+   "year": 1912,
+   "source_pg": 7164,
+   "words": 14413,
+   "letters": 58152
+  },
+  {
+   "id": "lysistrata",
+   "shelf": "Plays",
+   "title": "Lysistrata",
+   "author": "Aristophanes (Jack Lindsay translation)",
+   "year": 1925,
+   "source_pg": 7700,
+   "words": 14474,
+   "letters": 64155
+  },
+  {
+   "id": "the-happy-prince-and-other-tales",
+   "shelf": "Speeches and Short Works",
+   "title": "The Happy Prince and Other Tales",
+   "author": "Oscar Wilde",
+   "year": 1888,
+   "source_pg": 902,
+   "words": 16327,
+   "letters": 66121
+  },
+  {
+   "id": "shakespeare-s-sonnets",
+   "shelf": "Poetry",
+   "title": "Shakespeare's Sonnets",
+   "author": "William Shakespeare",
+   "year": 1609,
+   "source_pg": 1105,
+   "words": 17589,
+   "letters": 72989
+  },
+  {
+   "id": "a-midsummer-night-s-dream",
+   "shelf": "Plays",
+   "title": "A Midsummer Night's Dream",
+   "author": "William Shakespeare",
+   "year": 1600,
+   "source_pg": 1113,
+   "words": 17602,
+   "letters": 73162
+  },
+  {
+   "id": "the-tempest",
+   "shelf": "Plays",
+   "title": "The Tempest",
+   "author": "William Shakespeare",
+   "year": 1623,
+   "source_pg": 1135,
+   "words": 17863,
+   "letters": 74553
+  },
+  {
+   "id": "tartuffe",
+   "shelf": "Plays",
+   "title": "Tartuffe",
+   "author": "Moliere (Curtis Hidden Page translation)",
+   "year": 1908,
+   "source_pg": 2027,
+   "words": 18133,
+   "letters": 76454
+  },
+  {
+   "id": "macbeth",
+   "shelf": "Plays",
+   "title": "Macbeth",
+   "author": "William Shakespeare",
+   "year": 1623,
+   "source_pg": 1533,
+   "words": 18393,
+   "letters": 78982
+  },
+  {
+   "id": "doctor-faustus",
+   "shelf": "Plays",
+   "title": "Doctor Faustus",
+   "author": "Christopher Marlowe",
+   "year": 1604,
+   "source_pg": 779,
+   "words": 19376,
+   "letters": 85320
+  },
+  {
+   "id": "the-bhagavad-gita-the-song-celestial",
+   "shelf": "Ancient and Sacred Texts",
+   "title": "The Bhagavad Gita (The Song Celestial)",
+   "author": "Anonymous (Edwin Arnold translation)",
+   "year": 1885,
+   "source_pg": 2388,
+   "words": 20108,
+   "letters": 91395
+  },
+  {
+   "id": "the-importance-of-being-earnest",
+   "shelf": "Plays",
+   "title": "The Importance of Being Earnest",
+   "author": "Oscar Wilde",
+   "year": 1895,
+   "source_pg": 844,
+   "words": 20596,
+   "letters": 89788
+  },
+  {
+   "id": "r-u-r",
+   "shelf": "Plays",
+   "title": "R.U.R.",
+   "author": "Karel Capek (Paul Selver translation)",
+   "year": 1923,
+   "source_pg": 59112,
+   "words": 21512,
+   "letters": 93434
+  },
+  {
+   "id": "common-sense",
+   "shelf": "Philosophy and Essays",
+   "title": "Common Sense",
+   "author": "Thomas Paine",
+   "year": 1776,
+   "source_pg": 147,
+   "words": 21909,
+   "letters": 99506
+  },
+  {
+   "id": "king-lear",
+   "shelf": "Plays",
+   "title": "King Lear",
+   "author": "William Shakespeare",
+   "year": 1608,
+   "source_pg": 1128,
+   "words": 25222,
+   "letters": 105481
+  },
+  {
+   "id": "strange-case-of-dr-jekyll-and-mr-hyde",
+   "shelf": "Novels",
+   "title": "Strange Case of Dr Jekyll and Mr Hyde",
+   "author": "Robert Louis Stevenson",
+   "year": 1886,
+   "source_pg": 42,
+   "words": 25681,
+   "letters": 107725
+  },
+  {
+   "id": "romeo-and-juliet",
+   "shelf": "Plays",
+   "title": "Romeo and Juliet",
+   "author": "William Shakespeare",
+   "year": 1597,
+   "source_pg": 1112,
+   "words": 25792,
+   "letters": 104865
+  },
+  {
+   "id": "beowulf",
+   "shelf": "Epics and Myth",
+   "title": "Beowulf",
+   "author": "Anonymous (Francis Gummere translation)",
+   "year": 1910,
+   "source_pg": 981,
+   "words": 25879,
+   "letters": 113298
+  },
+  {
+   "id": "alice-s-adventures-in-wonderland",
+   "shelf": "Novels",
+   "title": "Alice's Adventures in Wonderland",
+   "author": "Lewis Carroll",
+   "year": 1865,
+   "source_pg": 11,
+   "words": 26464,
+   "letters": 108083
+  },
+  {
+   "id": "a-doll-s-house",
+   "shelf": "Plays",
+   "title": "A Doll's House",
+   "author": "Henrik Ibsen (R. Farquharson Sharp translation)",
+   "year": 1910,
+   "source_pg": 2542,
+   "words": 26479,
+   "letters": 105916
+  },
+  {
+   "id": "othello",
+   "shelf": "Plays",
+   "title": "Othello",
+   "author": "William Shakespeare",
+   "year": 1622,
+   "source_pg": 1127,
+   "words": 27999,
+   "letters": 114961
+  },
+  {
+   "id": "a-christmas-carol",
+   "shelf": "Novels",
+   "title": "A Christmas Carol",
+   "author": "Charles Dickens",
+   "year": 1843,
+   "source_pg": 46,
+   "words": 28540,
+   "letters": 121621
+  },
+  {
+   "id": "the-analects",
+   "shelf": "Philosophy and Essays",
+   "title": "The Analects",
+   "author": "Confucius (James Legge translation)",
+   "year": 1861,
+   "source_pg": 3330,
+   "words": 28774,
+   "letters": 122740
+  },
+  {
+   "id": "hamlet",
+   "shelf": "Plays",
+   "title": "Hamlet",
+   "author": "William Shakespeare",
+   "year": 1603,
+   "source_pg": 1122,
+   "words": 30196,
+   "letters": 125054
+  },
+  {
+   "id": "the-call-of-the-wild",
+   "shelf": "Novels",
+   "title": "The Call of the Wild",
+   "author": "Jack London",
+   "year": 1903,
+   "source_pg": 215,
+   "words": 31823,
+   "letters": 138098
+  },
+  {
+   "id": "the-song-of-hiawatha",
+   "shelf": "Poetry",
+   "title": "The Song of Hiawatha",
+   "author": "Henry Wadsworth Longfellow",
+   "year": 1855,
+   "source_pg": 19,
+   "words": 32121,
+   "letters": 146530
+  },
+  {
+   "id": "the-song-of-roland",
+   "shelf": "Epics and Myth",
+   "title": "The Song of Roland",
+   "author": "Anonymous (C. K. Scott Moncrieff translation)",
+   "year": 1919,
+   "source_pg": 391,
+   "words": 32382,
+   "letters": 138791
+  },
+  {
+   "id": "the-time-machine",
+   "shelf": "Novels",
+   "title": "The Time Machine",
+   "author": "H. G. Wells",
+   "year": 1895,
+   "source_pg": 35,
+   "words": 32446,
+   "letters": 141335
+  },
+  {
+   "id": "pygmalion",
+   "shelf": "Plays",
+   "title": "Pygmalion",
+   "author": "George Bernard Shaw",
+   "year": 1913,
+   "source_pg": 3825,
+   "words": 33543,
+   "letters": 144518
+  },
+  {
+   "id": "cyrano-de-bergerac",
+   "shelf": "Plays",
+   "title": "Cyrano de Bergerac",
+   "author": "Edmond Rostand (Gladys Thomas and Mary Guillemard translation)",
+   "year": 1898,
+   "source_pg": 1254,
+   "words": 34671,
+   "letters": 151944
+  },
+  {
+   "id": "the-oresteia-the-house-of-atreus",
+   "shelf": "Plays",
+   "title": "The Oresteia (The House of Atreus)",
+   "author": "Aeschylus (E. D. A. Morshead translation)",
+   "year": 1881,
+   "source_pg": 8604,
+   "words": 34706,
+   "letters": 147408
+  },
+  {
+   "id": "the-epic-of-gilgamesh-old-babylonian-version",
+   "shelf": "Ancient and Sacred Texts",
+   "title": "The Epic of Gilgamesh (Old Babylonian version)",
+   "author": "Anonymous (Morris Jastrow and Albert Clay translation)",
+   "year": 1920,
+   "source_pg": 11000,
+   "words": 35302,
+   "letters": 163837
+  },
+  {
+   "id": "candide",
+   "shelf": "Novels",
+   "title": "Candide",
+   "author": "Voltaire",
+   "year": 1759,
+   "source_pg": 19942,
+   "words": 35611,
+   "letters": 157163
+  },
+  {
+   "id": "the-theban-plays",
+   "shelf": "Plays",
+   "title": "The Theban Plays",
+   "author": "Sophocles (F. Storr translation)",
+   "year": 1912,
+   "source_pg": 31,
+   "words": 37299,
+   "letters": 158055
+  },
+  {
+   "id": "heart-of-darkness",
+   "shelf": "Novels",
+   "title": "Heart of Darkness",
+   "author": "Joseph Conrad",
+   "year": 1899,
+   "source_pg": 219,
+   "words": 37911,
+   "letters": 163579
+  },
+  {
+   "id": "faust-part-1",
+   "shelf": "Plays",
+   "title": "Faust, Part 1",
+   "author": "Johann Wolfgang von Goethe (Bayard Taylor translation)",
+   "year": 1870,
+   "source_pg": 14591,
+   "words": 38014,
+   "letters": 169535
+  },
+  {
+   "id": "the-wonderful-wizard-of-oz",
+   "shelf": "Novels",
+   "title": "The Wonderful Wizard of Oz",
+   "author": "L. Frank Baum",
+   "year": 1900,
+   "source_pg": 55,
+   "words": 39647,
+   "letters": 159125
+  },
+  {
+   "id": "narrative-of-the-life-of-frederick-douglass",
+   "shelf": "Philosophy and Essays",
+   "title": "Narrative of the Life of Frederick Douglass",
+   "author": "Frederick Douglass",
+   "year": 1845,
+   "source_pg": 23,
+   "words": 40696,
+   "letters": 175514
+  },
+  {
+   "id": "utopia",
+   "shelf": "Philosophy and Essays",
+   "title": "Utopia",
+   "author": "Thomas More",
+   "year": 1516,
+   "source_pg": 2130,
+   "words": 43500,
+   "letters": 187743
+  },
+  {
+   "id": "notes-from-the-underground",
+   "shelf": "Novels",
+   "title": "Notes from the Underground",
+   "author": "Fyodor Dostoevsky",
+   "year": 1918,
+   "source_pg": 600,
+   "words": 44009,
+   "letters": 185973
+  },
+  {
+   "id": "goblin-market-and-other-poems",
+   "shelf": "Poetry",
+   "title": "Goblin Market and Other Poems",
+   "author": "Christina Rossetti",
+   "year": 1862,
+   "source_pg": 16950,
+   "words": 45505,
+   "letters": 187425
+  },
+  {
+   "id": "peter-pan",
+   "shelf": "Novels",
+   "title": "Peter Pan",
+   "author": "J. M. Barrie",
+   "year": 1911,
+   "source_pg": 16,
+   "words": 47253,
+   "letters": 194964
+  },
+  {
+   "id": "the-great-gatsby",
+   "shelf": "Novels",
+   "title": "The Great Gatsby",
+   "author": "F. Scott Fitzgerald",
+   "year": 1925,
+   "source_pg": 64317,
+   "words": 48089,
+   "letters": 206438
+  },
+  {
+   "id": "the-prince",
+   "shelf": "Philosophy and Essays",
+   "title": "The Prince",
+   "author": "Niccolo Machiavelli (W. K. Marriott translation)",
+   "year": 1908,
+   "source_pg": 1232,
+   "words": 49715,
+   "letters": 224303
+  },
+  {
+   "id": "the-jungle-book",
+   "shelf": "Novels",
+   "title": "The Jungle Book",
+   "author": "Rudyard Kipling",
+   "year": 1894,
+   "source_pg": 236,
+   "words": 50837,
+   "letters": 208214
+  },
+  {
+   "id": "on-liberty",
+   "shelf": "Philosophy and Essays",
+   "title": "On Liberty",
+   "author": "John Stuart Mill",
+   "year": 1859,
+   "source_pg": 34901,
+   "words": 51989,
+   "letters": 246593
+  },
+  {
+   "id": "the-art-of-war",
+   "shelf": "Philosophy and Essays",
+   "title": "The Art of War",
+   "author": "Sun Tzu (Lionel Giles translation)",
+   "year": 1910,
+   "source_pg": 132,
+   "words": 53825,
+   "letters": 240557
+  },
+  {
+   "id": "the-mysterious-affair-at-styles",
+   "shelf": "Novels",
+   "title": "The Mysterious Affair at Styles",
+   "author": "Agatha Christie",
+   "year": 1920,
+   "source_pg": 863,
+   "words": 56491,
+   "letters": 244381
+  },
+  {
+   "id": "the-hound-of-the-baskervilles",
+   "shelf": "Novels",
+   "title": "The Hound of the Baskervilles",
+   "author": "Arthur Conan Doyle",
+   "year": 1902,
+   "source_pg": 2852,
+   "words": 59213,
+   "letters": 246191
+  },
+  {
+   "id": "the-war-of-the-worlds",
+   "shelf": "Novels",
+   "title": "The War of the Worlds",
+   "author": "H. G. Wells",
+   "year": 1898,
+   "source_pg": 36,
+   "words": 60022,
+   "letters": 266355
+  },
+  {
+   "id": "the-argonautica",
+   "shelf": "Epics and Myth",
+   "title": "The Argonautica",
+   "author": "Apollonius of Rhodes (R. C. Seaton translation)",
+   "year": 1912,
+   "source_pg": 830,
+   "words": 61217,
+   "letters": 262710
+  },
+  {
+   "id": "beyond-good-and-evil",
+   "shelf": "Philosophy and Essays",
+   "title": "Beyond Good and Evil",
+   "author": "Friedrich Nietzsche (Helen Zimmern translation)",
+   "year": 1907,
+   "source_pg": 4363,
+   "words": 62336,
+   "letters": 303727
+  },
+  {
+   "id": "around-the-world-in-eighty-days",
+   "shelf": "Novels",
+   "title": "Around the World in Eighty Days",
+   "author": "Jules Verne",
+   "year": 1873,
+   "source_pg": 103,
+   "words": 63270,
+   "letters": 288873
+  },
+  {
+   "id": "mrs-dalloway",
+   "shelf": "Novels",
+   "title": "Mrs Dalloway",
+   "author": "Virginia Woolf",
+   "year": 1925,
+   "source_pg": 71865,
+   "words": 63525,
+   "letters": 281235
+  },
+  {
+   "id": "plays-by-anton-chekhov-second-series-with-the-cherry-orchard",
+   "shelf": "Plays",
+   "title": "Plays by Anton Chekhov, Second Series (with The Cherry Orchard)",
+   "author": "Anton Chekhov (Julius West translation)",
+   "year": 1916,
+   "source_pg": 7986,
+   "words": 67021,
+   "letters": 283415
+  },
+  {
+   "id": "dubliners",
+   "shelf": "Novels",
+   "title": "Dubliners",
+   "author": "James Joyce",
+   "year": 1914,
+   "source_pg": 2814,
+   "words": 67512,
+   "letters": 285780
+  },
+  {
+   "id": "the-sun-also-rises",
+   "shelf": "Novels",
+   "title": "The Sun Also Rises",
+   "author": "Ernest Hemingway",
+   "year": 1926,
+   "source_pg": 67138,
+   "words": 67816,
+   "letters": 270288
+  },
+  {
+   "id": "treasure-island",
+   "shelf": "Novels",
+   "title": "Treasure Island",
+   "author": "Robert Louis Stevenson",
+   "year": 1883,
+   "source_pg": 120,
+   "words": 68227,
+   "letters": 275924
+  },
+  {
+   "id": "the-souls-of-black-folk",
+   "shelf": "Philosophy and Essays",
+   "title": "The Souls of Black Folk",
+   "author": "W. E. B. Du Bois",
+   "year": 1903,
+   "source_pg": 408,
+   "words": 68498,
+   "letters": 317410
+  },
+  {
+   "id": "the-adventures-of-tom-sawyer",
+   "shelf": "Novels",
+   "title": "The Adventures of Tom Sawyer",
+   "author": "Mark Twain",
+   "year": 1876,
+   "source_pg": 74,
+   "words": 70784,
+   "letters": 301098
+  },
+  {
+   "id": "meditations",
+   "shelf": "Philosophy and Essays",
+   "title": "Meditations",
+   "author": "Marcus Aurelius (Meric Casaubon translation)",
+   "year": 1634,
+   "source_pg": 2680,
+   "words": 71746,
+   "letters": 311910
+  },
+  {
+   "id": "essays-first-series",
+   "shelf": "Philosophy and Essays",
+   "title": "Essays, First Series",
+   "author": "Ralph Waldo Emerson",
+   "year": 1841,
+   "source_pg": 2944,
+   "words": 74181,
+   "letters": 325286
+  },
+  {
+   "id": "frankenstein",
+   "shelf": "Novels",
+   "title": "Frankenstein",
+   "author": "Mary Shelley",
+   "year": 1818,
+   "source_pg": 84,
+   "words": 74975,
+   "letters": 332423
+  },
+  {
+   "id": "the-autobiography-of-benjamin-franklin",
+   "shelf": "Philosophy and Essays",
+   "title": "The Autobiography of Benjamin Franklin",
+   "author": "Benjamin Franklin",
+   "year": 1791,
+   "source_pg": 20203,
+   "words": 75081,
+   "letters": 336609
+  },
+  {
+   "id": "northanger-abbey",
+   "shelf": "Novels",
+   "title": "Northanger Abbey",
+   "author": "Jane Austen",
+   "year": 1817,
+   "source_pg": 121,
+   "words": 77153,
+   "letters": 340104
+  },
+  {
+   "id": "the-picture-of-dorian-gray",
+   "shelf": "Novels",
+   "title": "The Picture of Dorian Gray",
+   "author": "Oscar Wilde",
+   "year": 1890,
+   "source_pg": 174,
+   "words": 78962,
+   "letters": 331516
+  },
+  {
+   "id": "paradise-lost",
+   "shelf": "Epics and Myth",
+   "title": "Paradise Lost",
+   "author": "John Milton",
+   "year": 1667,
+   "source_pg": 20,
+   "words": 79982,
+   "letters": 357034
+  },
+  {
+   "id": "the-secret-garden",
+   "shelf": "Novels",
+   "title": "The Secret Garden",
+   "author": "Frances Hodgson Burnett",
+   "year": 1911,
+   "source_pg": 113,
+   "words": 80632,
+   "letters": 326960
+  },
+  {
+   "id": "the-scarlet-letter",
+   "shelf": "Novels",
+   "title": "The Scarlet Letter",
+   "author": "Nathaniel Hawthorne",
+   "year": 1850,
+   "source_pg": 33,
+   "words": 83020,
+   "letters": 380729
+  },
+  {
+   "id": "persuasion",
+   "shelf": "Novels",
+   "title": "Persuasion",
+   "author": "Jane Austen",
+   "year": 1817,
+   "source_pg": 105,
+   "words": 83314,
+   "letters": 365216
+  },
+  {
+   "id": "idylls-of-the-king",
+   "shelf": "Poetry",
+   "title": "Idylls of the King",
+   "author": "Alfred, Lord Tennyson",
+   "year": 1885,
+   "source_pg": 610,
+   "words": 84175,
+   "letters": 347612
+  },
+  {
+   "id": "a-portrait-of-the-artist-as-a-young-man",
+   "shelf": "Novels",
+   "title": "A Portrait of the Artist as a Young Man",
+   "author": "James Joyce",
+   "year": 1916,
+   "source_pg": 4217,
+   "words": 84794,
+   "letters": 362071
+  },
+  {
+   "id": "a-vindication-of-the-rights-of-woman",
+   "shelf": "Philosophy and Essays",
+   "title": "A Vindication of the Rights of Woman",
+   "author": "Mary Wollstonecraft",
+   "year": 1792,
+   "source_pg": 3420,
+   "words": 86409,
+   "letters": 406550
+  },
+  {
+   "id": "the-age-of-innocence",
+   "shelf": "Novels",
+   "title": "The Age of Innocence",
+   "author": "Edith Wharton",
+   "year": 1920,
+   "source_pg": 541,
+   "words": 101297,
+   "letters": 451939
+  },
+  {
+   "id": "anne-of-green-gables",
+   "shelf": "Novels",
+   "title": "Anne of Green Gables",
+   "author": "L. M. Montgomery",
+   "year": 1908,
+   "source_pg": 45,
+   "words": 102501,
+   "letters": 432874
+  },
+  {
+   "id": "hard-times",
+   "shelf": "Novels",
+   "title": "Hard Times",
+   "author": "Charles Dickens",
+   "year": 1854,
+   "source_pg": 786,
+   "words": 103173,
+   "letters": 440678
+  },
+  {
+   "id": "twenty-thousand-leagues-under-the-sea",
+   "shelf": "Novels",
+   "title": "Twenty Thousand Leagues Under the Sea",
+   "author": "Jules Verne",
+   "year": 1873,
+   "source_pg": 164,
+   "words": 104341,
+   "letters": 466219
+  },
+  {
+   "id": "the-adventures-of-sherlock-holmes",
+   "shelf": "Novels",
+   "title": "The Adventures of Sherlock Holmes",
+   "author": "Arthur Conan Doyle",
+   "year": 1892,
+   "source_pg": 1661,
+   "words": 104380,
+   "letters": 431491
+  },
+  {
+   "id": "gulliver-s-travels",
+   "shelf": "Novels",
+   "title": "Gulliver's Travels",
+   "author": "Jonathan Swift",
+   "year": 1726,
+   "source_pg": 829,
+   "words": 105023,
+   "letters": 458963
+  },
+  {
+   "id": "the-aeneid",
+   "shelf": "Epics and Myth",
+   "title": "The Aeneid",
+   "author": "Virgil (John Dryden translation)",
+   "year": 1697,
+   "source_pg": 228,
+   "words": 107551,
+   "letters": 475869
+  },
+  {
+   "id": "the-nibelungenlied",
+   "shelf": "Epics and Myth",
+   "title": "The Nibelungenlied",
+   "author": "Anonymous (George Henry Needler translation)",
+   "year": 1904,
+   "source_pg": 7321,
+   "words": 108596,
+   "letters": 473064
+  },
+  {
+   "id": "thus-spake-zarathustra",
+   "shelf": "Philosophy and Essays",
+   "title": "Thus Spake Zarathustra",
+   "author": "Friedrich Nietzsche (Thomas Common translation)",
+   "year": 1909,
+   "source_pg": 1998,
+   "words": 110645,
+   "letters": 493681
+  },
+  {
+   "id": "adventures-of-huckleberry-finn",
+   "shelf": "Novels",
+   "title": "Adventures of Huckleberry Finn",
+   "author": "Mark Twain",
+   "year": 1884,
+   "source_pg": 76,
+   "words": 111070,
+   "letters": 427815
+  },
+  {
+   "id": "the-confessions-of-saint-augustine",
+   "shelf": "Philosophy and Essays",
+   "title": "The Confessions of Saint Augustine",
+   "author": "Augustine (Edward Pusey translation)",
+   "year": 1838,
+   "source_pg": 3296,
+   "words": 111820,
+   "letters": 470281
+  },
+  {
+   "id": "the-divine-comedy",
+   "shelf": "Epics and Myth",
+   "title": "The Divine Comedy",
+   "author": "Dante (Henry Wadsworth Longfellow translation)",
+   "year": 1867,
+   "source_pg": 1004,
+   "words": 113511,
+   "letters": 484674
+  },
+  {
+   "id": "madame-bovary",
+   "shelf": "Novels",
+   "title": "Madame Bovary",
+   "author": "Gustave Flaubert (Eleanor Marx-Aveling translation)",
+   "year": 1886,
+   "source_pg": 2413,
+   "words": 115623,
+   "letters": 507869
+  },
+  {
+   "id": "walden-with-civil-disobedience",
+   "shelf": "Philosophy and Essays",
+   "title": "Walden (with Civil Disobedience)",
+   "author": "Henry David Thoreau",
+   "year": 1854,
+   "source_pg": 205,
+   "words": 115654,
+   "letters": 496765
+  },
+  {
+   "id": "wuthering-heights",
+   "shelf": "Novels",
+   "title": "Wuthering Heights",
+   "author": "Emily Bronte",
+   "year": 1847,
+   "source_pg": 768,
+   "words": 115884,
+   "letters": 497956
+  },
+  {
+   "id": "sense-and-sensibility",
+   "shelf": "Novels",
+   "title": "Sense and Sensibility",
+   "author": "Jane Austen",
+   "year": 1811,
+   "source_pg": 161,
+   "words": 118857,
+   "letters": 525813
+  },
+  {
+   "id": "robinson-crusoe",
+   "shelf": "Novels",
+   "title": "Robinson Crusoe",
+   "author": "Daniel Defoe",
+   "year": 1719,
+   "source_pg": 521,
+   "words": 120898,
+   "letters": 480978
+  },
+  {
+   "id": "leaves-of-grass",
+   "shelf": "Poetry",
+   "title": "Leaves of Grass",
+   "author": "Walt Whitman",
+   "year": 1855,
+   "source_pg": 1322,
+   "words": 121399,
+   "letters": 542383
+  },
+  {
+   "id": "the-republic",
+   "shelf": "Philosophy and Essays",
+   "title": "The Republic",
+   "author": "Plato (Benjamin Jowett translation)",
+   "year": 1871,
+   "source_pg": 150,
+   "words": 124359,
+   "letters": 529640
+  },
+  {
+   "id": "don-juan",
+   "shelf": "Poetry",
+   "title": "Don Juan",
+   "author": "Lord Byron",
+   "year": 1824,
+   "source_pg": 21700,
+   "words": 125118,
+   "letters": 542485
+  },
+  {
+   "id": "pride-and-prejudice",
+   "shelf": "Novels",
+   "title": "Pride and Prejudice",
+   "author": "Jane Austen",
+   "year": 1813,
+   "source_pg": 1342,
+   "words": 127161,
+   "letters": 563940
+  },
+  {
+   "id": "the-odyssey",
+   "shelf": "Epics and Myth",
+   "title": "The Odyssey",
+   "author": "Homer (Samuel Butler translation)",
+   "year": 1900,
+   "source_pg": 1727,
+   "words": 129019,
+   "letters": 526017
+  },
+  {
+   "id": "a-tale-of-two-cities",
+   "shelf": "Novels",
+   "title": "A Tale of Two Cities",
+   "author": "Charles Dickens",
+   "year": 1859,
+   "source_pg": 98,
+   "words": 135859,
+   "letters": 584912
+  },
+  {
+   "id": "the-kalevala",
+   "shelf": "Epics and Myth",
+   "title": "The Kalevala",
+   "author": "Elias Lonnrot (John Martin Crawford translation)",
+   "year": 1888,
+   "source_pg": 5186,
+   "words": 137491,
+   "letters": 643085
+  },
+  {
+   "id": "the-age-of-fable",
+   "shelf": "Epics and Myth",
+   "title": "The Age of Fable",
+   "author": "Thomas Bulfinch",
+   "year": 1855,
+   "source_pg": 4925,
+   "words": 142499,
+   "letters": 641125
+  },
+  {
+   "id": "tess-of-the-d-urbervilles",
+   "shelf": "Novels",
+   "title": "Tess of the d'Urbervilles",
+   "author": "Thomas Hardy",
+   "year": 1891,
+   "source_pg": 110,
+   "words": 150013,
+   "letters": 656080
+  },
+  {
+   "id": "the-iliad",
+   "shelf": "Epics and Myth",
+   "title": "The Iliad",
+   "author": "Homer (Samuel Butler translation)",
+   "year": 1898,
+   "source_pg": 2199,
+   "words": 152757,
+   "letters": 633833
+  },
+  {
+   "id": "on-the-origin-of-species",
+   "shelf": "Philosophy and Essays",
+   "title": "On the Origin of Species",
+   "author": "Charles Darwin",
+   "year": 1859,
+   "source_pg": 1228,
+   "words": 154456,
+   "letters": 749857
+  },
+  {
+   "id": "emma",
+   "shelf": "Novels",
+   "title": "Emma",
+   "author": "Jane Austen",
+   "year": 1815,
+   "source_pg": 158,
+   "words": 157554,
+   "letters": 684887
+  },
+  {
+   "id": "oliver-twist",
+   "shelf": "Novels",
+   "title": "Oliver Twist",
+   "author": "Charles Dickens",
+   "year": 1838,
+   "source_pg": 730,
+   "words": 157969,
+   "letters": 686771
+  },
+  {
+   "id": "the-histories-of-herodotus-volume-1",
+   "shelf": "Ancient and Sacred Texts",
+   "title": "The Histories of Herodotus, Volume 1",
+   "author": "Herodotus (G. C. Macaulay translation)",
+   "year": 1890,
+   "source_pg": 2707,
+   "words": 159216,
+   "letters": 685731
+  },
+  {
+   "id": "mansfield-park",
+   "shelf": "Novels",
+   "title": "Mansfield Park",
+   "author": "Jane Austen",
+   "year": 1814,
+   "source_pg": 141,
+   "words": 159708,
+   "letters": 692269
+  },
+  {
+   "id": "dracula",
+   "shelf": "Novels",
+   "title": "Dracula",
+   "author": "Bram Stoker",
+   "year": 1897,
+   "source_pg": 345,
+   "words": 160393,
+   "letters": 643286
+  },
+  {
+   "id": "le-morte-d-arthur-volume-1",
+   "shelf": "Epics and Myth",
+   "title": "Le Morte d'Arthur, Volume 1",
+   "author": "Thomas Malory",
+   "year": 1485,
+   "source_pg": 1251,
+   "words": 168757,
+   "letters": 684562
+  },
+  {
+   "id": "uncle-tom-s-cabin",
+   "shelf": "Novels",
+   "title": "Uncle Tom's Cabin",
+   "author": "Harriet Beecher Stowe",
+   "year": 1852,
+   "source_pg": 203,
+   "words": 180821,
+   "letters": 765288
+  },
+  {
+   "id": "notre-dame-de-paris-the-hunchback",
+   "shelf": "Novels",
+   "title": "Notre-Dame de Paris (The Hunchback)",
+   "author": "Victor Hugo (Isabel Hapgood translation)",
+   "year": 1888,
+   "source_pg": 2610,
+   "words": 184441,
+   "letters": 826620
+  },
+  {
+   "id": "great-expectations",
+   "shelf": "Novels",
+   "title": "Great Expectations",
+   "author": "Charles Dickens",
+   "year": 1861,
+   "source_pg": 1400,
+   "words": 184471,
+   "letters": 762678
+  },
+  {
+   "id": "jane-eyre",
+   "shelf": "Novels",
+   "title": "Jane Eyre",
+   "author": "Charlotte Bronte",
+   "year": 1847,
+   "source_pg": 1260,
+   "words": 185374,
+   "letters": 788345
+  },
+  {
+   "id": "little-women",
+   "shelf": "Novels",
+   "title": "Little Women",
+   "author": "Louisa May Alcott",
+   "year": 1868,
+   "source_pg": 514,
+   "words": 186089,
+   "letters": 774349
+  },
+  {
+   "id": "democracy-in-america-volume-1",
+   "shelf": "Philosophy and Essays",
+   "title": "Democracy in America, Volume 1",
+   "author": "Alexis de Tocqueville (Henry Reeve translation)",
+   "year": 1835,
+   "source_pg": 815,
+   "words": 186544,
+   "letters": 893379
+  },
+  {
+   "id": "swann-s-way",
+   "shelf": "Novels",
+   "title": "Swann's Way",
+   "author": "Marcel Proust (C. K. Scott Moncrieff translation)",
+   "year": 1922,
+   "source_pg": 7178,
+   "words": 195216,
+   "letters": 853783
+  },
+  {
+   "id": "the-federalist-papers",
+   "shelf": "Philosophy and Essays",
+   "title": "The Federalist Papers",
+   "author": "Alexander Hamilton, James Madison and John Jay",
+   "year": 1788,
+   "source_pg": 18,
+   "words": 196176,
+   "letters": 950256
+  },
+  {
+   "id": "crime-and-punishment",
+   "shelf": "Novels",
+   "title": "Crime and Punishment",
+   "author": "Fyodor Dostoevsky (Constance Garnett translation)",
+   "year": 1914,
+   "source_pg": 2554,
+   "words": 203589,
+   "letters": 874683
+  },
+  {
+   "id": "moby-dick",
+   "shelf": "Novels",
+   "title": "Moby Dick",
+   "author": "Herman Melville",
+   "year": 1851,
+   "source_pg": 2489,
+   "words": 212220,
+   "letters": 951550
+  },
+  {
+   "id": "leviathan",
+   "shelf": "Philosophy and Essays",
+   "title": "Leviathan",
+   "author": "Thomas Hobbes",
+   "year": 1651,
+   "source_pg": 3207,
+   "words": 212256,
+   "letters": 949364
+  },
+  {
+   "id": "the-three-musketeers",
+   "shelf": "Novels",
+   "title": "The Three Musketeers",
+   "author": "Alexandre Dumas",
+   "year": 1846,
+   "source_pg": 1257,
+   "words": 229389,
+   "letters": 998742
+  },
+  {
+   "id": "the-idiot",
+   "shelf": "Novels",
+   "title": "The Idiot",
+   "author": "Fyodor Dostoevsky (Eva Martin translation)",
+   "year": 1915,
+   "source_pg": 2638,
+   "words": 241529,
+   "letters": 1042031
+  },
+  {
+   "id": "of-human-bondage",
+   "shelf": "Novels",
+   "title": "Of Human Bondage",
+   "author": "W. Somerset Maugham",
+   "year": 1915,
+   "source_pg": 351,
+   "words": 259435,
+   "letters": 1093990
+  },
+  {
+   "id": "metamorphoses",
+   "shelf": "Epics and Myth",
+   "title": "Metamorphoses",
+   "author": "Ovid (Henry Riley translation)",
+   "year": 1851,
+   "source_pg": [
+    21765,
+    26073
+   ],
+   "words": 261715,
+   "letters": 1168455
+  },
+  {
+   "id": "ulysses",
+   "shelf": "Novels",
+   "title": "Ulysses",
+   "author": "James Joyce",
+   "year": 1922,
+   "source_pg": 4300,
+   "words": 264144,
+   "letters": 1182218
+  },
+  {
+   "id": "the-canterbury-tales-and-other-poems",
+   "shelf": "Poetry",
+   "title": "The Canterbury Tales and Other Poems",
+   "author": "Geoffrey Chaucer",
+   "year": 1400,
+   "source_pg": 2383,
+   "words": 276611,
+   "letters": 1154378
+  },
+  {
+   "id": "homer-complete",
+   "shelf": "Collected",
+   "title": "Homer, Complete",
+   "author": "Homer",
+   "year": 1900,
+   "source_pg": [
+    2199,
+    1727
+   ],
+   "words": 281776,
+   "letters": 1159850
+  },
+  {
+   "id": "the-pickwick-papers",
+   "shelf": "Novels",
+   "title": "The Pickwick Papers",
+   "author": "Charles Dickens",
+   "year": 1837,
+   "source_pg": 580,
+   "words": 299980,
+   "letters": 1342947
+  },
+  {
+   "id": "vanity-fair",
+   "shelf": "Novels",
+   "title": "Vanity Fair",
+   "author": "William Makepeace Thackeray",
+   "year": 1848,
+   "source_pg": 599,
+   "words": 302269,
+   "letters": 1339830
+  },
+  {
+   "id": "the-faerie-queene",
+   "shelf": "Epics and Myth",
+   "title": "The Faerie Queene",
+   "author": "Edmund Spenser (J. C. Smith edition)",
+   "year": 1909,
+   "source_pg": [
+    70717,
+    72698
+   ],
+   "words": 305240,
+   "letters": 1339647
+  },
+  {
+   "id": "middlemarch",
+   "shelf": "Novels",
+   "title": "Middlemarch",
+   "author": "George Eliot",
+   "year": 1872,
+   "source_pg": 145,
+   "words": 316326,
+   "letters": 1397791
+  },
+  {
+   "id": "anna-karenina",
+   "shelf": "Novels",
+   "title": "Anna Karenina",
+   "author": "Leo Tolstoy (Constance Garnett translation)",
+   "year": 1901,
+   "source_pg": 1399,
+   "words": 349313,
+   "letters": 1525143
+  },
+  {
+   "id": "the-brothers-karamazov",
+   "shelf": "Novels",
+   "title": "The Brothers Karamazov",
+   "author": "Fyodor Dostoevsky (Constance Garnett translation)",
+   "year": 1912,
+   "source_pg": 28054,
+   "words": 350097,
+   "letters": 1491551
+  },
+  {
+   "id": "bleak-house",
+   "shelf": "Novels",
+   "title": "Bleak House",
+   "author": "Charles Dickens",
+   "year": 1853,
+   "source_pg": 1023,
+   "words": 353456,
+   "letters": 1495870
+  },
+  {
+   "id": "david-copperfield",
+   "shelf": "Novels",
+   "title": "David Copperfield",
+   "author": "Charles Dickens",
+   "year": 1850,
+   "source_pg": 766,
+   "words": 354758,
+   "letters": 1479411
+  },
+  {
+   "id": "the-wealth-of-nations",
+   "shelf": "Philosophy and Essays",
+   "title": "The Wealth of Nations",
+   "author": "Adam Smith",
+   "year": 1776,
+   "source_pg": 3300,
+   "words": 378449,
+   "letters": 1769316
+  },
+  {
+   "id": "the-joyce-shelf",
+   "shelf": "Collected",
+   "title": "The Joyce Shelf",
+   "author": "James Joyce",
+   "year": 1922,
+   "source_pg": [
+    4300,
+    2814,
+    4217
+   ],
+   "words": 416450,
+   "letters": 1830069
+  },
+  {
+   "id": "don-quixote",
+   "shelf": "Novels",
+   "title": "Don Quixote",
+   "author": "Miguel de Cervantes (John Ormsby translation)",
+   "year": 1885,
+   "source_pg": 996,
+   "words": 427192,
+   "letters": 1791514
+  },
+  {
+   "id": "the-count-of-monte-cristo",
+   "shelf": "Novels",
+   "title": "The Count of Monte Cristo",
+   "author": "Alexandre Dumas",
+   "year": 1846,
+   "source_pg": 1184,
+   "words": 460232,
+   "letters": 2022386
+  },
+  {
+   "id": "war-and-peace",
+   "shelf": "Novels",
+   "title": "War and Peace",
+   "author": "Leo Tolstoy (Louise and Aylmer Maude translation)",
+   "year": 1922,
+   "source_pg": 2600,
+   "words": 562668,
+   "letters": 2516917
+  },
+  {
+   "id": "les-miserables",
+   "shelf": "Novels",
+   "title": "Les Miserables",
+   "author": "Victor Hugo (Isabel Hapgood translation)",
+   "year": 1887,
+   "source_pg": 135,
+   "words": 564356,
+   "letters": 2519708
+  },
+  {
+   "id": "the-complete-novels-of-jane-austen",
+   "shelf": "Collected",
+   "title": "The Complete Novels of Jane Austen",
+   "author": "Jane Austen",
+   "year": 1817,
+   "source_pg": [
+    1342,
+    161,
+    158,
+    105,
+    121,
+    141
+   ],
+   "words": 723747,
+   "letters": 3172229
+  },
+  {
+   "id": "the-king-james-bible",
+   "shelf": "Ancient and Sacred Texts",
+   "title": "The King James Bible",
+   "author": "Various",
+   "year": 1611,
+   "source_pg": 10,
+   "words": 790393,
+   "letters": 3225906
+  },
+  {
+   "id": "the-dostoevsky-shelf",
+   "shelf": "Collected",
+   "title": "The Dostoevsky Shelf",
+   "author": "Fyodor Dostoevsky",
+   "year": 1918,
+   "source_pg": [
+    2554,
+    28054,
+    2638,
+    600
+   ],
+   "words": 839224,
+   "letters": 3594238
+  },
+  {
+   "id": "the-complete-works-of-william-shakespeare",
+   "shelf": "Collected",
+   "title": "The Complete Works of William Shakespeare",
+   "author": "William Shakespeare",
+   "year": 1623,
+   "source_pg": 100,
+   "words": 962829,
+   "letters": 4057309
+  },
+  {
+   "id": "the-dickens-shelf",
+   "shelf": "Collected",
+   "title": "The Dickens Shelf",
+   "author": "Charles Dickens",
+   "year": 1861,
+   "source_pg": [
+    46,
+    730,
+    98,
+    1400,
+    766,
+    1023,
+    786,
+    580
+   ],
+   "words": 1618206,
+   "letters": 6914888
+  }
+ ]
+}

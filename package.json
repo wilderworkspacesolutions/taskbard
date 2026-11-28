@@ -1,0 +1,90 @@
+{
+  "name": "taskbard",
+  "productName": "Taskbard",
+  "version": "0.1.0",
+  "description": "The bard in your taskbar. Counts the letters and words you type and cheers when you match a classic book.",
+  "main": "src/main.js",
+  "author": "Stripey Cat Games",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "demo": "electron . --demo",
+    "test": "node test/counter.test.js && node test/milestones.test.js",
+    "dist": "npm test && electron-builder --win"
+  },
+  "dependencies": {
+    "uiohook-napi": "^1.5.4"
+  },
+  "devDependencies": {
+    "electron": "^37.2.0",
+    "electron-builder": "^26.18.0"
+  },
+  "allowScripts": {
+    "electron@37.10.3": true,
+    "uiohook-napi@1.5.5": true
+  },
+  "build": {
+    "appId": "com.stripeycatgames.taskbard",
+    "productName": "Taskbard",
+    "copyright": "Copyright 2026 Stripey Cat Games",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "renderer/**/*",
+      "data/milestones.json",
+      "assets/**/*",
+      "package.json",
+      "LICENSE",
+      "CREDITS.md",
+      "README.md",
+      "licenses/**/*"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "node_modules/uiohook-napi/**",
+      "assets/**"
+    ],
+    "win": {
+      "icon": "assets/taskbard.ico",
+      "signAndEditExecutable": true,
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "Taskbard-${version}-portable.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": false,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Taskbard",
+      "uninstallDisplayName": "Taskbard",
+      "installerIcon": "assets/taskbard.ico",
+      "uninstallerIcon": "assets/taskbard.ico",
+      "deleteAppDataOnUninstall": false,
+      "runAfterFinish": true,
+      "artifactName": "Taskbard-Setup-${version}.${ext}"
+    },
+    "npmRebuild": false,
+    "extraFiles": [
+      {
+        "from": "licenses",
+        "to": "licenses"
+      }
+    ]
+  }
+}

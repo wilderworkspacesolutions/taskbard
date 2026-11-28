@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Taskbard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <img class="wordmark" src="wordmark.png" alt="Taskbard" />
+      <nav class="tabs" role="tablist" aria-label="Taskbard sections">
+        <button role="tab" data-tab="overview" aria-selected="true">Overview</button>
+        <button role="tab" data-tab="shelves" aria-selected="false">Shelves</button>
+        <button role="tab" data-tab="calendar" aria-selected="false">Calendar</button>
+        <button role="tab" data-tab="stats" aria-selected="false">Stats</button>
+        <button role="tab" data-tab="settings" aria-selected="false">Settings</button>
+      </nav>
+      <span class="edition-badge" id="edition-badge"></span>
+    </header>
+
+    <main>
+      <!-- Overview -->
+      <section class="panel" id="tab-overview" role="tabpanel">
+        <div class="paused-banner" id="paused-banner" hidden>Counting is paused. <button class="link-btn" id="unpause">Resume</button></div>
+        <div class="hero-row">
+          <div class="big-stat">
+            <span class="label">Lifetime</span>
+            <span class="big" id="ov-life-words">0</span>
+            <span class="sub"><span id="ov-life-letters">0</span> letters</span>
+          </div>
+          <div class="big-stat">
+            <span class="label">Today</span>
+            <span class="big" id="ov-today-words">0</span>
+            <span class="sub"><span id="ov-today-letters">0</span> letters</span>
+          </div>
+          <div class="big-stat">
+            <span class="label">Streak</span>
+            <span class="big" id="ov-streak">0</span>
+            <span class="sub" id="ov-streak-sub">days in a row</span>
+          </div>
+          <div class="big-stat">
+            <span class="label">Shelf</span>
+            <span class="big" id="ov-shelf">0</span>
+            <span class="sub">of <span id="ov-shelf-total">0</span> books</span>
+          </div>
+        </div>
+
+        <div class="card next-card">
+          <span class="label">Next book</span>
+          <h2 id="next-title">...</h2>
+          <p class="muted" id="next-author"></p>
+          <div class="bar" role="progressbar" aria-labelledby="next-title" id="next-bar-wrap"><div class="bar-fill" id="next-bar"></div></div>
+          <p class="next-detail" id="next-detail"></p>
+        </div>
+
+        <div class="card">
+          <span class="label">Recently shelved</span>
+          <ul class="recent" id="recent"></ul>
+        </div>
+      </section>
+
+      <!-- Shelves -->
+      <section class="panel" id="tab-shelves" role="tabpanel" hidden>
+        <div class="toolbar">
+          <div class="seg" role="group" aria-label="Filter books">
+            <button data-filter="all" aria-pressed="true">All</button>
+            <button data-filter="unlocked" aria-pressed="false">On my shelf</button>
+            <button data-filter="locked" aria-pressed="false">Still to write</button>
+          </div>
+          <span class="muted" id="shelf-summary"></span>
+        </div>
+        <div id="shelves"></div>
+      </section>
+
+      <!-- Calendar -->
+      <section class="panel" id="tab-calendar" role="tabpanel" hidden>
+        <div class="card">
+          <div class="cal-head">
+            <span class="label">The last year of typing</span>
+            <span class="legend">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</span>
+          </div>
+          <div class="heatmap-wrap">
+            <div class="heat-days" aria-hidden="true"><span></span><span></span><span>Mon</span><span></span><span>Wed</span><span></span><span>Fri</span><span></span></div>
+            <div>
+              <div class="heat-months" id="heat-months" aria-hidden="true"></div>
+              <div class="heatmap" id="heatmap" role="grid" aria-label="Words typed per day"></div>
+            </div>
+          </div>
+          <p class="day-detail" id="day-detail">Click a day to see its counts.</p>
+        </div>
+        <div class="card">
+          <span class="label">Recent days</span>
+          <table class="days-table">
+            <thead><tr><th>Day</th><th class="num">Words</th><th class="num">Letters</th></tr></thead>
+            <tbody id="days-table"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Stats -->
+      <section class="panel" id="tab-stats" role="tabpanel" hidden>
+        <div class="stat-grid" id="stat-grid"></div>
+        <div class="card">
+          <span class="label">Shelves</span>
+          <ul class="shelf-bars" id="shelf-bars"></ul>
+        </div>
+        <div class="card" id="editions-card" hidden>
+          <span class="label">Finished Editions</span>
+          <ul class="recent" id="editions"></ul>
+        </div>
+      </section>
+
+      <!-- Settings -->
+      <section class="panel" id="tab-settings" role="tabpanel" hidden>
+        <div class="card">
+          <span class="label">Counting</span>
+          <label class="toggle"><input type="checkbox" data-setting="paused" /> <span>Pause counting <span class="muted">(or press <kbd id="hotkey"></kbd>)</span></span></label>
+          <label class="toggle"><input type="checkbox" data-setting="startWithWindows" /> <span>Start Taskbard with Windows</span></label>
+        </div>
+        <div class="card">
+          <span class="label">Typewriter monkey</span>
+          <label class="toggle"><input type="checkbox" data-setting="monkey" /> <span>Show the typewriter monkey above the clock <span class="muted">(milestone toasts then appear beside him)</span></span></label>
+        </div>
+        <div class="card">
+          <span class="label">Notifications</span>
+          <label class="toggle"><input type="checkbox" data-setting="toasts" /> <span>Show a toast when I match a book</span></label>
+          <label class="toggle"><input type="checkbox" data-setting="sound" /> <span>Play a sound with toasts</span></label>
+        </div>
+        <div class="card">
+          <span class="label">Rewrite the Library</span>
+          <p id="rewrite-text">Match every book on every shelf to unlock a new Edition. The shelves start over, your lifetime totals stay, and the finished Edition earns a badge.</p>
+          <button class="btn gold" id="rewrite" disabled>Rewrite the Library</button>
+        </div>
+        <div class="card">
+          <span class="label">Your data</span>
+          <p>Export your counts as a JSON file, or erase them and start fresh.</p>
+          <div class="btn-row">
+            <button class="btn" id="export">Export stats</button>
+            <button class="btn danger" id="reset">Erase all stats</button>
+          </div>
+          <p class="muted" id="data-msg"></p>
+        </div>
+        <div class="card about">
+          <span class="label">Privacy</span>
+          <p><strong>Taskbard counts, it never records.</strong> Each key press is turned into "letter", "end of word" or "ignore" the moment it happens, and only two running totals are kept. Taskbard never stores which keys you press, has no network code, and works fully offline. Shortcuts like Ctrl+C are not counted.</p>
+          <span class="label">About</span>
+          <p>Taskbard <span id="version"></span> by Stripey Cat Games. Book lengths were measured from public-domain texts at Project Gutenberg (gutenberg.org), with the Gutenberg header and licence removed. Translations are public-domain editions.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="preview-mock.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
