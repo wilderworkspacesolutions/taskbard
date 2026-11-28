@@ -8,7 +8,7 @@ const path = require('path');
 const { BrowserWindow, screen, ipcMain } = require('electron');
 
 const MONKEY_W = 60;
-const MONKEY_H = 56;
+const MONKEY_H = 80; // extra room above his head for petting hearts
 const TOAST_W = 392;
 const TOAST_H = 150;
 const GAP = 6;
@@ -67,6 +67,7 @@ function createOverlays({ root, preload, onOpenWindow }) {
     if (monkey && !monkey.isDestroyed()) { monkey.showInactive(); return; }
     monkey = overlayWindow(MONKEY_W, MONKEY_H);
     monkey.setBounds(anchor().monkey);
+    monkey.setIgnoreMouseEvents(true, { forward: true });
     monkey.loadFile(path.join(root, 'renderer', 'monkey.html'));
     if (process.env.TASKBARD_DEBUG) {
       monkey.webContents.on('did-finish-load', () => console.log('[dbg] monkey loaded', JSON.stringify(monkey.getBounds())));
@@ -129,6 +130,9 @@ function createOverlays({ root, preload, onOpenWindow }) {
   }
 
   ipcMain.on('taskbard:monkey-click', () => onOpenWindow());
+  ipcMain.on('taskbard:monkey-hover', (_e, over) => {
+    if (monkey && !monkey.isDestroyed()) monkey.setIgnoreMouseEvents(!over, { forward: true });
+  });
   ipcMain.on('taskbard:toast-click', () => {
     if (toast && !toast.isDestroyed()) toast.hide();
     onOpenWindow();

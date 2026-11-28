@@ -9,7 +9,7 @@
 
 const path = require('path');
 const fs = require('fs');
-const { app, Tray, Menu, Notification, globalShortcut, nativeImage, shell, BrowserWindow, ipcMain, dialog } = require('electron');
+const { app, Tray, Menu, Notification, globalShortcut, nativeImage, shell, BrowserWindow, ipcMain, dialog, nativeTheme } = require('electron');
 const { uIOhook, UiohookKey } = require('uiohook-napi');
 const { Counter, buildKeyKinds } = require('./counter');
 const { Store, today, fresh: freshSave } = require('./store');
@@ -119,12 +119,15 @@ function start() {
 }
 
 function captureScreens(dir) {
+  const theme = process.argv.find((a) => a.startsWith('--theme='));
+  if (theme) nativeTheme.themeSource = theme.slice(8);
   openWindow();
   win.webContents.setBackgroundThrottling(false);
   win.setAlwaysOnTop(true);
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
   win.webContents.once('did-finish-load', async () => {
     fs.mkdirSync(dir, { recursive: true });
+    await win.webContents.executeJavaScript("document.documentElement.classList.add('capture')");
     await wait(1500);
     for (const tab of ['overview', 'shelves', 'calendar', 'stats', 'settings']) {
       await win.webContents.executeJavaScript(`document.querySelector('[data-tab=${tab}]').click();` +
@@ -132,6 +135,8 @@ function captureScreens(dir) {
       await win.webContents.executeJavaScript('new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))');
       win.webContents.invalidate();
       await wait(1500);
+      // page capture can't see the Mica backdrop, so paint the matching solid Windows colour for the shot
+      await win.webContents.executeJavaScript("document.documentElement.classList.add('capture')");
       const img = await win.webContents.capturePage();
       fs.writeFileSync(path.join(dir, `window-${tab}.png`), img.toPNG());
     }
@@ -259,15 +264,20 @@ function openWindow() {
     win.focus();
     return;
   }
+  // Windows 11 22H2+ gets the Mica backdrop; older Windows gets a matching solid colour
+  const build = Number((require('os').release().split('.')[2]) || 0);
+  const mica = process.platform === 'win32' && build >= 22621;
+  const dark = nativeTheme.shouldUseDarkColors;
   win = new BrowserWindow({
-    width: 940,
-    height: 680,
+    width: 980,
+    height: 700,
     minWidth: 760,
     minHeight: 560,
     show: false,
     title: 'Taskbard',
     icon: ICON_ICO,
-    backgroundColor: '#f6efe2',
+    backgroundColor: mica ? '#00000000' : (dark ? '#202020' : '#f3f3f3'),
+    ...(mica ? { backgroundMaterial: 'mica' } : {}),
     autoHideMenuBar: true,
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),

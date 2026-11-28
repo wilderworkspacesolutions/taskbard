@@ -15,6 +15,7 @@ contextBridge.exposeInMainWorld('taskbard', {
   onMonkeyEvent: (cb) => ipcRenderer.on('monkey:event', (_e, kind) => cb(kind)),
   onMonkeyState: (cb) => ipcRenderer.on('monkey:state', (_e, s) => cb(s)),
   monkeyClick: () => ipcRenderer.send('taskbard:monkey-click'),
+  monkeyHover: (over) => ipcRenderer.send('taskbard:monkey-hover', !!over),
   // Taskbard toasts
   onToastShow: (cb) => ipcRenderer.on('toast:show', (_e, t) => cb(t)),
   onToastHide: (cb) => ipcRenderer.on('toast:hide', () => cb()),

@@ -69,6 +69,17 @@ function streaks() {
 
 // ---------- overview ----------
 
+function bookIcon() {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('viewBox', '0 0 16 16');
+  svg.setAttribute('class', 'li-icon');
+  const path = document.createElementNS(ns, 'path');
+  path.setAttribute('d', 'M2 3.5c2-.8 4-.8 6 .6 2-1.4 4-1.4 6-.6v9c-2-.8-4-.8-6 .6-2-1.4-4-1.4-6-.6zM8 4.1v9');
+  svg.append(path);
+  return svg;
+}
+
 function renderOverview() {
   const t = state.totals;
   const td = state.days[state.today] || { w: 0, l: 0 };
@@ -78,9 +89,14 @@ function renderOverview() {
   $('ov-life-letters').textContent = fmt(t.letters);
   $('ov-today-words').textContent = fmt(td.w);
   $('ov-today-letters').textContent = fmt(td.l);
-  $('ov-streak').textContent = fmt(s.current);
-  $('ov-streak-sub').textContent = s.current === 1 ? 'day in a row' : 'days in a row';
+  $('ov-streak').textContent = `${fmt(s.current)} ${s.current === 1 ? 'day' : 'days'}`;
+  $('ov-streak-sub').textContent = s.longest > s.current ? `Best: ${fmt(s.longest)} days` : 'Your best yet';
   $('ov-shelf').textContent = fmt(have);
+  const hr = new Date().getHours();
+  $('greeting').textContent = hr < 12 ? 'Good morning' : hr < 18 ? 'Good afternoon' : 'Good evening';
+  $('greeting-sub').textContent = td.w
+    ? `You've typed ${fmt(td.w)} words today. Keep going!`
+    : 'Your next book is waiting. Start typing anywhere.';
   $('ov-shelf-total').textContent = fmt(state.milestones.length);
   $('paused-banner').hidden = !state.settings.paused;
 
@@ -88,16 +104,20 @@ function renderOverview() {
   if (nb) {
     const { m, p } = nb;
     $('next-title').textContent = m.title;
-    $('next-author').textContent = `${m.author} · ${m.shelf}`;
+    $('next-author').textContent = `${m.author} \u00b7 ${m.shelf}`;
+    $('next-pct').textContent = `${pct(p)} written`;
+    $('next-pill').hidden = false;
     $('next-bar').style.width = pct(p);
     $('next-bar-wrap').setAttribute('aria-valuenow', String(Math.floor(p * 100)));
     const wordsLeft = Math.max(0, m.words - state.editionTotals.words);
     const lettersLeft = Math.max(0, m.letters - state.editionTotals.letters);
-    $('next-detail').textContent = `${pct(p)} written. ${fmt(wordsLeft)} more words or ${fmt(lettersLeft)} more letters to go.`;
+    $('next-detail').textContent = `${fmt(wordsLeft)} words or ${fmt(lettersLeft)} letters to go`;
   } else {
     $('next-title').textContent = 'Every book is on your shelf!';
     $('next-author').textContent = 'You can Rewrite the Library from Settings.';
     $('next-bar').style.width = '100%';
+    $('next-pct').textContent = '';
+    $('next-pill').hidden = true;
     $('next-detail').textContent = '';
   }
 
@@ -108,13 +128,12 @@ function renderOverview() {
     .filter(([id]) => byId.has(id))
     .sort((a, b) => b[1].at.localeCompare(a[1].at))
     .slice(0, 5);
-  if (!list.length) recent.append(el('li', 'muted', 'Nothing yet. Your first book is only a few hundred words away.'));
+  if (!list.length) recent.append(el('li', 'empty', 'Nothing yet. Your first book is only a few hundred words away.'));
   for (const [id, u] of list) {
     const m = byId.get(id);
     const li = el('li');
-    const left = el('span');
-    left.append(el('strong', null, m.title), document.createTextNode(` matched by ${u.by}`));
-    li.append(left, el('span', 'when', shortDate(new Date(u.at))));
+    li.append(bookIcon(), el('span', 'li-main', m.title), el('span', 'li-meta', shortDate(new Date(u.at))));
+    li.title = `${m.title}, matched by ${u.by}`;
     recent.append(li);
   }
 }
@@ -197,7 +216,7 @@ function renderCalendar() {
     if (newMonth && col - lastLabelCol >= 3) {
       lastLabelCol = col;
       const lab = el('span', null, d.toLocaleDateString('en-GB', { month: 'short' }));
-      lab.style.left = `${col * 14}px`;
+      lab.style.left = `${col * 11}px`;
       months.append(lab);
     }
     const b = el('button');
@@ -212,7 +231,7 @@ function renderCalendar() {
     b.addEventListener('click', () => showDay(key));
     grid.append(b);
   }
-  months.style.width = `${53 * 14}px`;
+  months.style.width = `${53 * 11}px`;
   if (selectedDay) showDay(selectedDay);
 
   const body = $('days-table');
@@ -229,8 +248,8 @@ function renderCalendar() {
 // ---------- stats ----------
 
 function statTile(label, big, sub) {
-  const t = el('div', 'big-stat');
-  t.append(el('span', 'label', label), el('span', 'big', big), el('span', 'sub', sub || ''));
+  const t = el('div', 'tile');
+  t.append(el('span', 'caption', label), el('span', 'metric', big), el('span', 'tile-sub', sub || ''));
   return t;
 }
 
@@ -264,8 +283,8 @@ function renderStats() {
     if (!books.length) continue;
     const done = books.filter((m) => state.unlocked[m.id]).length;
     const li = el('li');
-    const bar = el('div', 'bar');
-    const fill = el('div', 'bar-fill');
+    const bar = el('div', 'progress');
+    const fill = el('div', 'progress-fill');
     fill.style.width = `${(done / books.length) * 100}%`;
     bar.append(fill);
     li.append(el('span', null, shelf), bar, el('span', 'num muted', `${done}/${books.length}`));
@@ -278,7 +297,7 @@ function renderStats() {
   list.replaceChildren();
   for (const e of eds) {
     const li = el('li');
-    li.append(el('span', null, `Edition ${e.edition}: ${fmt(e.words)} words`), el('span', 'when', shortDate(new Date(e.completed))));
+    li.append(el('span', 'li-main', `Edition ${e.edition}: ${fmt(e.words)} words`), el('span', 'li-meta', shortDate(new Date(e.completed))));
     list.append(li);
   }
 }
@@ -296,8 +315,8 @@ function renderSettings() {
   const all = state.milestones.length;
   $('rewrite').disabled = have < all;
   $('rewrite-text').textContent = have < all
-    ? `Match every book on every shelf to unlock a new Edition (${fmt(have)} of ${fmt(all)} so far). The shelves start over, your lifetime totals stay, and the finished Edition earns a badge.`
-    : 'Every book is on your shelf. Start a new Edition: the shelves start over, your lifetime totals stay, and this Edition earns a badge.';
+    ? `Match all ${fmt(all)} books to start a new Edition (${fmt(have)} so far). Shelves start over; lifetime totals stay.`
+    : 'Every book is on your shelf. Start a new Edition: shelves start over, lifetime totals stay.';
 }
 
 // ---------- wiring ----------
@@ -305,6 +324,7 @@ function renderSettings() {
 function render() {
   if (!state) return;
   $('edition-badge').textContent = `Edition ${state.edition}`;
+  railTyping();
   renderOverview();
   renderShelves();
   renderCalendar();
@@ -313,15 +333,39 @@ function render() {
 }
 
 function selectTab(name) {
-  document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === name)));
-  document.querySelectorAll('.panel').forEach((p) => { p.hidden = p.id !== `tab-${name}`; });
+  document.querySelectorAll('.nav-item').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === name)));
+  document.querySelectorAll('.page').forEach((p) => { p.hidden = p.id !== `tab-${name}`; });
+  document.querySelector('.content').scrollTop = 0;
+}
+
+// the monkey in the rail: types along when today's count grows, and can be petted
+let railLastToday = null;
+let railTimer = null;
+function railMonkey(frame, ms) {
+  const img = $('rail-monkey');
+  img.src = `monkey/${frame}.png`;
+  clearTimeout(railTimer);
+  railTimer = setTimeout(() => { img.src = 'monkey/idle.png'; }, ms);
+}
+function railTyping() {
+  const td = state.days[state.today] || { w: 0, l: 0 };
+  const n = td.l + td.w;
+  if (railLastToday !== null && n > railLastToday) railMonkey(n % 2 ? 'typeL' : 'typeR', 500);
+  railLastToday = n;
+}
+function petRailMonkey() {
+  railMonkey('space', 1000);
+  const box = document.querySelector('.rail-monkey');
+  const img = $('rail-monkey');
+  PetHeart.burst(box, img.offsetLeft + img.offsetWidth / 2 - 6, img.offsetTop - 4);
 }
 
 function wire() {
-  document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => selectTab(b.dataset.tab)));
-  document.querySelectorAll('.seg button').forEach((b) => b.addEventListener('click', () => {
+  document.querySelectorAll('.nav-item').forEach((b) => b.addEventListener('click', () => selectTab(b.dataset.tab)));
+  $('rail-monkey').addEventListener('click', petRailMonkey);
+  document.querySelectorAll('.segmented button').forEach((b) => b.addEventListener('click', () => {
     filter = b.dataset.filter;
-    document.querySelectorAll('.seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    document.querySelectorAll('.segmented button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
     renderShelves();
   }));
   document.querySelectorAll('[data-setting]').forEach((box) => box.addEventListener('change', async () => {
@@ -335,7 +379,7 @@ function wire() {
   $('unpause').addEventListener('click', async () => { state = await window.taskbard.setSetting('paused', false); render(); });
   $('export').addEventListener('click', async () => {
     const r = await window.taskbard.exportStats();
-    $('data-msg').textContent = r && r.ok ? `Saved to ${r.path}` : '';
+    if (r && r.ok) $('data-msg').textContent = `Saved to ${r.path}`;
   });
   $('reset').addEventListener('click', async () => {
     const s = await window.taskbard.resetAll();

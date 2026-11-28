@@ -80,6 +80,17 @@ window.taskbard.onMonkeyState((s) => {
   if (s.sound) { soundOn = !!s.sound.on; TypewriterSound.setVolume(s.sound.volume); }
   show(resting());
 });
-img.addEventListener('click', () => window.taskbard.monkeyClick());
+// click to pet him (a happy face and a heart); double-click opens Taskbard
+function pet() {
+  lastInput = Date.now();
+  play([['blink', 110], ['space', 900], ['idle', 10]]);
+  const r = img.getBoundingClientRect();
+  PetHeart.burst(document.getElementById('stage'), r.left + r.width / 2 - 6, r.top - 6);
+}
+img.addEventListener('click', pet);
+img.addEventListener('dblclick', () => window.taskbard.monkeyClick());
+// only the monkey himself catches the mouse; the empty space around him is click-through
+img.addEventListener('mouseenter', () => window.taskbard.monkeyHover(true));
+img.addEventListener('mouseleave', () => window.taskbard.monkeyHover(false));
 setInterval(() => { if (Date.now() >= busyUntil && current !== 'typeL' && current !== 'typeR' && current !== 'space') show(resting()); }, 15000);
 idleLife();

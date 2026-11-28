@@ -6,7 +6,10 @@ html, body {
   background: transparent;
   user-select: none;
 }
-body {
+#stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -16,4 +19,16 @@ body {
   width: auto;
   image-rendering: pixelated;
   cursor: pointer;
+}
+/* petting: a pixel heart floats up and fades */
+.pet-heart {
+  position: absolute;
+  pointer-events: none;
+  animation: pet-float 1.4s ease-out forwards;
+}
+.pet-heart svg { display: block; }
+@keyframes pet-float {
+  0% { transform: translateY(6px) scale(0.6); opacity: 0; }
+  15% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-22px) scale(1); opacity: 0; }
 }
