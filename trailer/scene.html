@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Taskbard trailer</title>
+    <link rel="stylesheet" href="scene.css" />
+  </head>
+  <body>
+    <div id="frame">
+      <div id="camera">
+        <div id="stage">
+          <div id="wallpaper"></div>
+          <div id="sky-tint"></div>
+
+          <!-- app windows -->
+          <div class="win" id="w-notes" style="left:930px;top:300px;width:840px;height:560px">
+            <div class="titlebar"><span class="app-ico notes"></span><span class="title">to-do.txt  ·  Notes</span><span class="caps"><i class="c-min"></i><i class="c-max"></i><i class="c-close"></i></span></div>
+            <div class="menubar"><span>File</span><span>Edit</span><span>View</span></div>
+            <pre class="doc mono" id="notes-text"></pre>
+          </div>
+
+          <div class="win" id="w-mail" style="left:420px;top:170px;width:980px;height:640px">
+            <div class="titlebar"><span class="app-ico mail"></span><span class="title">New message  ·  Mail</span><span class="caps"><i class="c-min"></i><i class="c-max"></i><i class="c-close"></i></span></div>
+            <div class="mail-fields">
+              <div><b>To</b><span class="chip">Sam Rivera</span></div>
+              <div><b>Subject</b><span id="mail-subject"></span></div>
+            </div>
+            <pre class="doc" id="mail-body"></pre>
+            <div class="send">Send</div>
+          </div>
+
+          <div class="win" id="w-sheet" style="left:260px;top:120px;width:1020px;height:620px">
+            <div class="titlebar"><span class="app-ico sheet"></span><span class="title">budget.sheet  ·  Sheets</span><span class="caps"><i class="c-min"></i><i class="c-max"></i><i class="c-close"></i></span></div>
+            <div class="formula"><span class="fx">fx</span><span id="sheet-formula"></span></div>
+            <div class="grid" id="sheet-grid"></div>
+          </div>
+
+          <div class="win" id="w-write" style="left:560px;top:120px;width:1060px;height:700px">
+            <div class="titlebar"><span class="app-ico write"></span><span class="title">chapter-3  ·  Write</span><span class="caps"><i class="c-min"></i><i class="c-max"></i><i class="c-close"></i></span></div>
+            <div class="page"><pre class="doc serif" id="write-text"></pre></div>
+          </div>
+
+          <div class="win taskbard-win" id="w-taskbard" style="left:372px;top:96px;width:1176px;height:842px">
+            <div class="titlebar dark"><img class="tb-ico" src="../assets/icon-64.png" alt="" /><span class="title">Taskbard</span><span class="caps"><i class="c-min"></i><i class="c-max"></i><i class="c-close"></i></span></div>
+            <div class="shots">
+              <img id="shot-overview" src="../itch/screenshots/dark/window-overview.png" alt="" />
+              <img id="shot-shelves" src="../itch/screenshots/dark/window-shelves.png" alt="" />
+              <img id="shot-calendar" src="../itch/screenshots/dark/window-calendar.png" alt="" />
+              <img id="shot-stats" src="../itch/screenshots/dark/window-stats.png" alt="" />
+            </div>
+          </div>
+
+          <!-- toast, left of the monkey -->
+          <div id="toast">
+            <div class="t-app"><img src="../assets/icon-32.png" alt="" /> Taskbard</div>
+            <div class="t-main">
+              <img class="t-logo" src="../assets/icon-256.png" alt="" />
+              <div>
+                <div class="t-title" id="t-title"></div>
+                <div class="t-line" id="t-line1"></div>
+                <div class="t-line" id="t-line2"></div>
+                <div class="t-foot" id="t-foot"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- taskbar -->
+          <div id="taskbar">
+            <div class="tb-center">
+              <span class="tb-start"><i></i><i></i><i></i><i></i></span>
+              <span class="tb-search">Search</span>
+              <span class="tb-app folder"></span>
+              <span class="tb-app browser"></span>
+              <span class="tb-app notes" id="tb-notes"></span>
+              <span class="tb-app mail" id="tb-mail"></span>
+              <span class="tb-app sheet" id="tb-sheet"></span>
+              <span class="tb-app write" id="tb-write"></span>
+            </div>
+            <div class="tb-tray">
+              <span class="tray-ico chev">&#8963;</span>
+              <img class="tray-ico taskbard" id="tray-taskbard" src="../assets/icon-32.png" alt="" />
+              <span class="tray-ico wifi"></span>
+              <span class="tray-ico vol"></span>
+              <span class="clock"><b id="clock-time">9:00 AM</b><span id="clock-date">11/28/2026</span></span>
+            </div>
+          </div>
+          <div id="night-light"></div>
+
+          <!-- the monkey sits on the taskbar's top edge, above the clock -->
+          <div id="monkey-box"><img id="monkey" src="../renderer/monkey/sleep.png" alt="" /></div>
+          <div id="hearts"></div>
+          <div id="cursor"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M4 2l15 11.5-6.6 1.2 3.8 7-2.9 1.4-3.7-7.1L4 19.5z" fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round"/></svg></div>
+          <div id="click-ring"></div>
+        </div>
+      </div>
+      <div id="vignette"></div>
+      <div id="endcard">
+        <div class="capsule"><img src="../renderer/wordmark-dark.png" alt="Taskbard" /></div>
+        <div class="tagline">The bard in your taskbar.</div>
+        <div class="cta">Free on itch.io &nbsp;·&nbsp; stripeycatgames.itch.io/taskbard</div>
+      </div>
+      <div id="fade"></div>
+    </div>
+    <script src="../renderer/typewriter-sound.js"></script>
+    <script src="scene.js"></script>
+  </body>
+</html>

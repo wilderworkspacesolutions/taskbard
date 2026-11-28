@@ -7,3 +7,6 @@ itch/
 IDEA.md
 PLAN.md
 *.log
+trailer/out/
+trailer/*.mp4
+trailer/*.log
