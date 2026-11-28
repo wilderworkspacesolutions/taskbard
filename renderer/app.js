@@ -287,6 +287,9 @@ function renderStats() {
 
 function renderSettings() {
   document.querySelectorAll('[data-setting]').forEach((box) => { box.checked = !!state.settings[box.dataset.setting]; });
+  const vol = $('typing-volume');
+  if (document.activeElement !== vol) vol.value = String(Math.round((state.settings.typingVolume ?? 0.35) * 100));
+  vol.disabled = !state.settings.typingSound || state.settings.monkey === false;
   $('hotkey').textContent = state.hotkey;
   $('version').textContent = state.version ? `v${state.version}` : '';
   const have = Object.keys(state.unlocked).length;
@@ -325,6 +328,10 @@ function wire() {
     state = await window.taskbard.setSetting(box.dataset.setting, box.checked);
     render();
   }));
+  $('typing-volume').addEventListener('change', async (e) => {
+    state = await window.taskbard.setSetting('typingVolume', Number(e.target.value) / 100);
+    render();
+  });
   $('unpause').addEventListener('click', async () => { state = await window.taskbard.setSetting('paused', false); render(); });
   $('export').addEventListener('click', async () => {
     const r = await window.taskbard.exportStats();

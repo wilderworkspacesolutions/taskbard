@@ -39,7 +39,7 @@
     state = {
       version: '0.1.0 (preview)', today: key(today), created: created.toISOString(), edition: 1, editions: [],
       totals, editionTotals: totals, days, unlocked,
-      settings: { paused: false, sound: true, toasts: true, monkey: true, startWithWindows: false },
+      settings: { paused: false, sound: true, toasts: true, monkey: true, typingSound: false, typingVolume: 0.35, startWithWindows: false },
       hotkey: 'Ctrl+Alt+Shift+T', milestones,
     };
     return state;

@@ -21,7 +21,7 @@ function fresh() {
     days: {},                                 // "YYYY-MM-DD": { l, w }
     unlocked: {},                             // milestone id: { at, by: "words" | "letters" }
     editions: [],                             // finished Editions: { edition, completed, words, letters }
-    settings: { paused: false, sound: true, toasts: true, monkey: true, startWithWindows: false },
+    settings: { paused: false, sound: true, toasts: true, monkey: true, typingSound: false, typingVolume: 0.35, startWithWindows: false },
   };
 }
 

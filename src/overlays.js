@@ -19,6 +19,7 @@ function createOverlays({ root, preload, onOpenWindow }) {
   let toastTimer = null;
   let hideTimer = null;
   let paused = false;
+  let sound = { on: false, volume: 0.35 };
 
   const baseWebPrefs = { preload, contextIsolation: true, nodeIntegration: false, sandbox: true, spellcheck: false, backgroundThrottling: false };
 
@@ -75,7 +76,7 @@ function createOverlays({ root, preload, onOpenWindow }) {
     }
     monkey.once('ready-to-show', () => {
       monkey.showInactive();
-      send('monkey:state', { paused });
+      send('monkey:state', { paused, sound });
     });
     monkey.on('closed', () => { monkey = null; });
   }
@@ -96,7 +97,12 @@ function createOverlays({ root, preload, onOpenWindow }) {
 
   function setPaused(p) {
     paused = !!p;
-    send('monkey:state', { paused });
+    send('monkey:state', { paused, sound });
+  }
+
+  function setSound(on, volume) {
+    sound = { on: !!on, volume: typeof volume === 'number' ? volume : sound.volume };
+    send('monkey:state', { paused, sound });
   }
 
   function ensureToast() {
@@ -132,7 +138,7 @@ function createOverlays({ root, preload, onOpenWindow }) {
   screen.on('display-removed', place);
 
   return {
-    showMonkey, hideMonkey, monkeyEvent, setPaused, showToast,
+    showMonkey, hideMonkey, monkeyEvent, setPaused, setSound, showToast,
     isMonkeyShown: () => !!(monkey && !monkey.isDestroyed()),
   };
 }

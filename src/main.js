@@ -26,6 +26,9 @@ const ICON_ICO = path.join(ASSETS, 'taskbard.ico');
 const ICON_TOAST = path.join(ASSETS, 'icon-256.png');
 const DEMO = process.argv.includes('--demo');
 
+// the typewriter sounds play from a window nobody clicks, so allow audio without a click first
+app.commandLine.appendSwitch('autoplay-policy', 'no-user-gesture-required');
+
 if (!app.requestSingleInstanceLock()) {
   app.quit();
 } else {
@@ -71,6 +74,7 @@ function start() {
   overlays = createOverlays({ root: ROOT, preload: path.join(__dirname, 'preload.js'), onOpenWindow: openWindow });
   if (store.data.settings.monkey !== false) overlays.showMonkey();
   overlays.setPaused(store.data.settings.paused);
+  overlays.setSound(store.data.settings.typingSound, store.data.settings.typingVolume);
 
   globalShortcut.register(PAUSE_HOTKEY, togglePause);
 
@@ -230,7 +234,11 @@ function showStatsToast() {
 function setMonkey(on) {
   store.data.settings.monkey = !!on;
   if (!overlays) return;
-  if (on) { overlays.showMonkey(); overlays.setPaused(store.data.settings.paused); } else overlays.hideMonkey();
+  if (on) {
+    overlays.showMonkey();
+    overlays.setPaused(store.data.settings.paused);
+    overlays.setSound(store.data.settings.typingSound, store.data.settings.typingVolume);
+  } else overlays.hideMonkey();
 }
 
 function togglePause() {
@@ -305,8 +313,9 @@ function registerIpc() {
 
   ipcMain.handle('taskbard:set-setting', (_e, key, value) => {
     const s = store.data.settings;
-    if (!['paused', 'sound', 'toasts', 'monkey', 'startWithWindows'].includes(key)) return stateForWindow();
-    s[key] = !!value;
+    if (!['paused', 'sound', 'toasts', 'monkey', 'typingSound', 'typingVolume', 'startWithWindows'].includes(key)) return stateForWindow();
+    s[key] = key === 'typingVolume' ? Math.max(0, Math.min(1, Number(value) || 0)) : !!value;
+    if ((key === 'typingSound' || key === 'typingVolume') && overlays) overlays.setSound(s.typingSound, s.typingVolume);
     if (key === 'paused' && overlays) overlays.setPaused(s.paused);
     if (key === 'monkey') setMonkey(s.monkey);
     if (key === 'startWithWindows') app.setLoginItemSettings({ openAtLogin: s.startWithWindows });
@@ -396,6 +405,10 @@ function buildMenu() {
     { type: 'separator' },
     { label: 'Pause counting', type: 'checkbox', checked: s.paused, accelerator: PAUSE_HOTKEY, click: togglePause },
     { label: 'Typewriter monkey', type: 'checkbox', checked: s.monkey !== false, click: () => { setMonkey(s.monkey === false); store.dirty = true; store.save(); pushState(); } },
+    {
+      label: 'Typewriter sounds', type: 'checkbox', checked: !!s.typingSound, enabled: s.monkey !== false,
+      click: () => { s.typingSound = !s.typingSound; overlays.setSound(s.typingSound, s.typingVolume); store.dirty = true; store.save(); pushState(); },
+    },
     { label: 'Toast sound', type: 'checkbox', checked: s.sound, click: () => { s.sound = !s.sound; store.dirty = true; store.save(); pushState(); } },
     {
       label: 'Start with Windows', type: 'checkbox', checked: s.startWithWindows,

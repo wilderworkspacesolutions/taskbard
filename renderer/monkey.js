@@ -16,6 +16,7 @@ let restTimer = null;
 let lastInput = Date.now();
 let paused = false;
 let paw = false;
+let soundOn = false;
 
 function show(frame) {
   if (current === frame) return;
@@ -50,6 +51,7 @@ function play(steps) {
 
 function onEvent(kind) {
   if (paused) return;
+  if (soundOn && kind !== 'success') TypewriterSound.play(kind);
   lastInput = Date.now();
   if (kind === 'success') { play([['cheer', 700], ['page', 1400], ['cheer', 600], ['idle', 10]]); return; }
   if (Date.now() < busyUntil && current !== 'typeL' && current !== 'typeR') return; // let one-shots finish
@@ -73,7 +75,11 @@ function idleLife() {
 }
 
 window.taskbard.onMonkeyEvent(onEvent);
-window.taskbard.onMonkeyState((s) => { paused = !!s.paused; show(resting()); });
+window.taskbard.onMonkeyState((s) => {
+  paused = !!s.paused;
+  if (s.sound) { soundOn = !!s.sound.on; TypewriterSound.setVolume(s.sound.volume); }
+  show(resting());
+});
 img.addEventListener('click', () => window.taskbard.monkeyClick());
 setInterval(() => { if (Date.now() >= busyUntil && current !== 'typeL' && current !== 'typeR' && current !== 'space') show(resting()); }, 15000);
 idleLife();
